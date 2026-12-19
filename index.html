@@ -1,0 +1,1067 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Headway Pre-Intermediate (Units 7–11) · Final Exam Revision | Magdi Al-Sayed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --fs:17px;
+  --bg:#F2F4F7; --surface:#FFFFFF; --ink:#14213D; --muted:#56627A; --line:#D7DDE6;
+  --accent:#B4532A; --accent-ink:#FFFFFF; --blue:#2B5C8A; --blue-bg:#E4ECF5;
+  --ok:#2F6B3A; --ok-bg:#E2EFDF; --bad:#A8321F; --bad-bg:#F7E2DC; --hint-bg:#FFF2D2; --hint-ink:#5C4300;
+  --gap-bg:#E6ECF4; --img-bg:#FFFFFF; --track:#DCE2EA;
+  --ar-bg:#F8FAFC; --ar-border:#2B5C8A;
+  --ev-bg:#FFE58F; --ev-ink:#14213D; --ev-ring:#D48806;
+  --display:'Oswald','Arial Narrow',Arial,sans-serif;
+  --body:'Public Sans',Arial,Helvetica,sans-serif;
+  --ar:'Readex Pro','Public Sans',Tahoma,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E1424; --surface:#172036; --ink:#E9EDF4; --muted:#A3AEC2; --line:#2B3651;
+  --accent:#E58C5F; --accent-ink:#14213D; --blue:#8DB6E0; --blue-bg:#1E2C47;
+  --ok:#8FD19A; --ok-bg:#1D3A26; --bad:#F29A88; --bad-bg:#45211A; --hint-bg:#3A3118; --hint-ink:#F4DFA6;
+  --gap-bg:#24324F; --img-bg:#FFFFFF; --track:#2B3651;
+  --ar-bg:#1C2742; --ar-border:#8DB6E0;
+  --ev-bg:#6B4E00; --ev-ink:#FFF7DB; --ev-ring:#F4C150;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0E1424; --surface:#172036; --ink:#E9EDF4; --muted:#A3AEC2; --line:#2B3651;
+  --accent:#E58C5F; --accent-ink:#14213D; --blue:#8DB6E0; --blue-bg:#1E2C47;
+  --ok:#8FD19A; --ok-bg:#1D3A26; --bad:#F29A88; --bad-bg:#45211A; --hint-bg:#3A3118; --hint-ink:#F4DFA6;
+  --gap-bg:#24324F; --img-bg:#FFFFFF; --track:#2B3651;
+  --ar-bg:#1C2742; --ar-border:#8DB6E0;
+  --ev-bg:#6B4E00; --ev-ink:#FFF7DB; --ev-ring:#F4C150;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{font-size:var(--fs)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1rem;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+
+/* Top Sticky Bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar-in{max-width:860px;margin:0 auto;padding-block:8px;padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px));display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-weight:600;letter-spacing:.5px;text-transform:uppercase;font-size:16px;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.brand span{color:var(--accent)}
+.brand-logo{width:30px;height:30px;object-fit:contain;display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.2))}
+.prog-wrap{flex:1 1 90px;display:flex;align-items:center;gap:8px;min-width:90px}
+.prog{flex:1;min-width:50px;height:8px;background:var(--track);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.pct{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar-tools{display:flex;align-items:center;gap:6px;flex-wrap:nowrap}
+.linkbtn{background:var(--bg);border:1px solid var(--line);color:var(--ink);font-family:var(--body);font-size:13px;font-weight:600;padding:6px 10px;border-radius:8px;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;line-height:1.1;min-height:34px}
+.linkbtn:hover{border-color:var(--blue);color:var(--blue)}
+.linkbtn.icon{padding:6px 8px;min-width:34px;justify-content:center}
+.linkbtn.accent-pill{background:var(--blue-bg);border-color:transparent;color:var(--blue)}
+.linkbtn.accent-pill:hover{border-color:var(--blue)}
+
+main{max-width:860px;margin:0 auto;padding-block:22px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,6vw,46px);text-transform:uppercase;letter-spacing:.5px}
+h2{font-size:clamp(22px,4.2vw,28px)}
+h3{font-size:1.15rem}
+p{margin:0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent)}
+.muted{color:var(--muted)}
+.stack{display:flex;flex-direction:column;gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:18px;min-width:0}
+
+/* Teacher Branding Banner */
+.teacher-banner{
+  background:linear-gradient(135deg,#14213D 0%,#1E3A5F 100%);
+  color:#FFFFFF;
+  border-radius:16px;
+  padding:16px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+  border:1px solid rgba(255,255,255,.14);
+  box-shadow:0 6px 20px rgba(20,33,61,.16);
+}
+.teacher-left{display:flex;align-items:center;gap:14px;min-width:0}
+.teacher-logo{flex:0 0 auto;width:72px;height:72px;display:grid;place-items:center}
+.teacher-logo img{width:72px;height:72px;object-fit:contain;display:block;filter:drop-shadow(0 3px 8px rgba(0,0,0,.38))}
+.teacher-info{display:flex;flex-direction:column;gap:2px}
+.teacher-tagline{font-family:var(--display);font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#F6BE4F;font-weight:600}
+.teacher-name{font-family:var(--display);font-size:25px;letter-spacing:.6px;line-height:1.1;color:#FFFFFF}
+.teacher-sub{font-size:13px;color:#CFD9EA}
+.teacher-contact{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.24);
+  color:#FFFFFF;
+  padding:8px 14px;
+  border-radius:99px;
+  font-weight:600;
+  font-size:15px;
+  font-variant-numeric:tabular-nums;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.teacher-contact:hover{background:rgba(255,255,255,.22)}
+
+/* Arabic Explanation Styling */
+.ar{font-family:var(--ar);direction:rtl;text-align:right;unicode-bidi:plaintext}
+.ar-note{
+  font-family:var(--ar);
+  direction:rtl;
+  text-align:right;
+  font-size:.88rem;
+  line-height:1.7;
+  color:var(--ink);
+  background:var(--ar-bg);
+  border-right:3.5px solid var(--ar-border);
+  border-radius:8px;
+  padding:9px 12px;
+  margin-top:6px;
+}
+.ar-note .en{direction:ltr;unicode-bidi:isolate;font-family:var(--body);font-weight:700;color:var(--blue)}
+.fb .fb-ar{
+  display:block;
+  font-family:var(--ar);
+  direction:rtl;
+  text-align:right;
+  font-size:.88rem;
+  margin-top:6px;
+  padding-top:6px;
+  border-top:1px dashed rgba(128,128,128,.35);
+  line-height:1.6;
+}
+.ar-intro{
+  font-family:var(--ar);
+  direction:rtl;
+  text-align:right;
+  font-size:.92rem;
+  color:var(--muted);
+  line-height:1.7;
+}
+
+.btn{appearance:none;border:none;border-radius:10px;font:inherit;font-weight:600;font-size:1rem;min-height:48px;padding:11px 18px;cursor:pointer;background:var(--accent);color:var(--accent-ink);display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.blue{background:var(--blue);color:#FFFFFF}
+.btn.danger{background:transparent;color:var(--bad);border:1.5px solid var(--bad)}
+.btn:focus-visible,.opt:focus-visible,.linkbtn:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row.between{justify-content:space-between}
+.row.end{justify-content:flex-end}
+.q{font-size:1.18rem;line-height:1.55;font-weight:500}
+.gap{display:inline-block;min-width:74px;padding:0 8px;border-bottom:2px solid var(--blue);background:var(--gap-bg);border-radius:4px 4px 0 0;text-align:center}
+.gap.filled{color:var(--ok);font-weight:700;border-color:var(--ok)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts.tf{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:560px){.opts:not(.tf){grid-template-columns:1fr}}
+.opt{
+  appearance:none;font:inherit;font-size:1rem;text-align:left;min-height:54px;
+  padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);
+  background:var(--surface);color:var(--ink);cursor:pointer;
+  display:flex;align-items:center;gap:10px;line-height:1.35;
+}
+.opt-ltr{
+  flex:0 0 28px;height:28px;border-radius:7px;
+  background:var(--blue-bg);color:var(--blue);
+  font-family:var(--display);font-size:15px;font-weight:600;
+  display:grid;place-items:center;
+}
+.opt-txt{flex:1;min-width:0}
+.opt:hover:not(:disabled){border-color:var(--blue)}
+.opt.ok{background:var(--ok-bg);border-color:var(--ok);color:var(--ink);font-weight:600}
+.opt.ok .opt-ltr{background:var(--ok);color:#FFFFFF}
+.opt.bad{background:var(--bad-bg);border-color:var(--bad);color:var(--ink);text-decoration:line-through}
+.opt.bad .opt-ltr{background:var(--bad);color:#FFFFFF;text-decoration:none}
+.opt.show{border-color:var(--ok);border-style:dashed;border-width:2px}
+.opt:disabled{cursor:default}
+.fb{border-radius:10px;padding:12px 16px;font-size:.96rem}
+.fb:empty{display:none}
+.fb.ok{background:var(--ok-bg)}
+.fb.bad{background:var(--bad-bg)}
+.fb.hint{background:var(--hint-bg);color:var(--hint-ink)}
+.fb b{font-weight:700}
+input[type=text],input[type=search]{font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;width:100%;min-width:0}
+.counter{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.box{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg);display:flex;flex-direction:column;gap:6px;min-width:0}
+.box h3{font-size:1.12rem;color:var(--blue)}
+.ex{font-style:italic;font-size:.94rem;line-height:1.55}
+.parts{display:flex;flex-direction:column;gap:10px}
+.part{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;text-align:left;width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer}
+.part:hover{border-color:var(--blue)}
+.num{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-size:20px;background:var(--blue-bg);color:var(--blue)}
+.part.done .num{background:var(--ok-bg);color:var(--ok)}
+.part .t{font-weight:600;font-size:1.05rem}
+.part .d{font-size:.85rem;color:var(--muted)}
+.score{font-variant-numeric:tabular-nums;font-weight:700;font-size:14px;white-space:nowrap}
+.group{font-family:var(--display);font-size:16px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.basket{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;background:var(--blue-bg);border-radius:10px;padding:10px 14px;font-size:15px}
+.stamps{display:flex;gap:6px;flex-wrap:wrap}
+.stamp{font-size:13px;padding:3px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted);background:var(--surface)}
+.stamp.on{border-color:var(--ok);color:var(--ok);font-weight:700;background:var(--ok-bg)}
+.cert{border:2px solid var(--ink);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:16px;background:var(--surface)}
+.cert-brand{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.cert-brand-left{display:flex;align-items:center;gap:12px}
+.cert-logo{width:52px;height:52px;object-fit:contain;display:block}
+.big{font-family:var(--display);font-size:62px;font-weight:700;line-height:1}
+.barrow{display:grid;grid-template-columns:minmax(0,1fr) 120px 52px;gap:10px;align-items:center;font-size:15px}
+.minibar{height:8px;background:var(--track);border-radius:99px;overflow:hidden}
+.minibar i{display:block;height:100%;background:var(--blue)}
+.minibar i.low{background:var(--accent)}
+.rev-pill{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:var(--ok-bg);color:var(--ok);margin-left:8px;vertical-align:middle}
+.rev-pill.warn{background:var(--bad-bg);color:var(--bad)}
+.rev-pill.amber{background:var(--hint-bg);color:var(--hint-ink)}
+
+/* Reading Passage Box + Auto Evidence Highlighting */
+.passage-details{border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden}
+.passage-details summary{
+  list-style:none;cursor:pointer;padding:12px 16px;
+  background:var(--blue-bg);color:var(--ink);
+  font-weight:700;font-size:.96rem;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+}
+.passage-details summary::-webkit-details-marker{display:none}
+.passage-details summary::after{content:"Hide passage ▴";font-size:13px;font-weight:600;color:var(--blue)}
+.passage-details:not([open]) summary::after{content:"Show passage ▾"}
+.passage-body{padding:16px 18px;font-size:.97rem;line-height:1.75;display:flex;flex-direction:column;gap:11px}
+.passage-body p{margin:0}
+.ev-banner{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  background:var(--hint-bg);color:var(--hint-ink);
+  border-bottom:1px solid var(--line);
+  padding:8px 14px;font-size:13.5px;font-weight:600;
+}
+.ev-banner .ar{font-family:var(--ar);direction:rtl}
+mark.ev-mark{
+  background:var(--ev-bg);
+  color:var(--ev-ink);
+  padding:2px 5px;
+  border-radius:5px;
+  box-shadow:0 0 0 2px var(--ev-ring);
+  font-weight:600;
+  animation:evPulse .6s ease-out;
+}
+@keyframes evPulse{
+  0%{box-shadow:0 0 0 6px rgba(212,136,6,.55)}
+  100%{box-shadow:0 0 0 2px var(--ev-ring)}
+}
+
+/* Irregular Verbs Reference Modal */
+.modal-backdrop{
+  position:fixed;inset:0;z-index:50;
+  background:rgba(10,16,30,.62);
+  backdrop-filter:blur(3px);
+  display:grid;place-items:center;
+  padding:16px;
+}
+.modal{
+  background:var(--surface);color:var(--ink);
+  border:1px solid var(--line);border-radius:16px;
+  width:min(700px,100%);max-height:86vh;
+  display:flex;flex-direction:column;overflow:hidden;
+  box-shadow:0 20px 50px rgba(0,0,0,.35);
+}
+.modal-head{
+  padding:16px 18px;border-bottom:1px solid var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  background:var(--blue-bg);
+}
+.modal-head h3{font-size:21px;color:var(--ink)}
+.modal-close{
+  appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  width:36px;height:36px;border-radius:9px;cursor:pointer;font-size:18px;font-weight:700;
+  display:grid;place-items:center;
+}
+.modal-search{padding:12px 18px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.modal-body{overflow-y:auto;padding:0 18px 16px}
+.vtable{width:100%;border-collapse:collapse;font-size:.93rem}
+.vtable th,.vtable td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left}
+.vtable th{position:sticky;top:0;background:var(--surface);font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);z-index:1}
+.vtable td.v3{font-weight:700;color:var(--blue)}
+.vtable td.ar-col{font-family:var(--ar);direction:rtl;text-align:right;font-size:.88rem}
+.vtable tr:hover td{background:var(--bg)}
+
+/* Mistakes Promo Box */
+.mistake-box{
+  border:1.5px solid var(--accent);
+  background:var(--surface);
+  border-radius:14px;
+  padding:16px 18px;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+
+@media (max-width:600px){
+  .bar-in{gap:8px}
+  .brand-text{display:none}
+  .barrow{grid-template-columns:minmax(0,1fr) 70px 46px}
+  .card{padding:18px}
+  .teacher-banner{padding:14px 16px}
+  .teacher-logo,.teacher-logo img{width:60px;height:60px}
+}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <div class="brand">
+    <img id="nav-logo" class="brand-logo" alt="Professional Learning">
+    <span class="brand-text"><span>Headway</span> Pre-Int · U7–11</span>
+  </div>
+  <div class="prog-wrap">
+    <div class="prog" aria-hidden="true"><i id="progbar"></i></div>
+    <div class="pct" id="pct">0%</div>
+  </div>
+  <div class="bar-tools">
+    <button class="linkbtn accent-pill" id="verbsbtn" type="button" title="Irregular Verbs Reference / الأفعال الشاذة">📖 Verbs</button>
+    <button class="linkbtn icon" id="fontdec" type="button" aria-label="Decrease font size" title="تصغير الخط">A-</button>
+    <button class="linkbtn icon" id="fontinc" type="button" aria-label="Increase font size" title="تكبير الخط">A+</button>
+    <button class="linkbtn icon" id="themebtn" type="button" aria-label="Toggle dark/light theme" title="تبديل الوضع الداكن/الفاتح">🌙</button>
+    <button class="linkbtn" id="homebtn" type="button">Map</button>
+  </div>
+</div></header>
+<main id="app"></main>
+
+<!-- Irregular Verbs Reference Modal -->
+<div class="modal-backdrop" id="verbs-modal" hidden role="dialog" aria-modal="true" aria-labelledby="verbs-title">
+  <div class="modal">
+    <div class="modal-head">
+      <div>
+        <h3 id="verbs-title">Irregular Verbs Reference · الأفعال الشاذة</h3>
+        <p class="muted" style="font-size:13px">Essential V1 / V2 / V3 forms for Units 7 &amp; 11 (Present Perfect &amp; Passive)</p>
+      </div>
+      <button class="modal-close" id="verbs-close" type="button" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-search">
+      <input type="search" id="verbs-filter" placeholder="Search verb (e.g. write, grown, يكتب)..." autocomplete="off">
+    </div>
+    <div class="modal-body">
+      <table class="vtable">
+        <thead>
+          <tr><th>Base (V1)</th><th>Past (V2)</th><th>Past Participle (V3)</th><th style="text-align:right">المعنى</th></tr>
+        </thead>
+        <tbody id="verbs-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script>
+const LOGO_DATA_URI="data:image/png;base64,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";
+const UNIT={"brand": "Headway <span>Pre-Int</span> · U7–11", "eyebrow": "Headway Pre-Intermediate (2nd Ed.) · Units 7–11 · Final Exam Revision", "h1": "Final Exam Revision", "lsKey": "headway-preint-u7-11-magdi-v5", "scoreTitle": "Headway Pre-Int (Units 7–11) · Score Report", "teacherName": "Magdi Al-Sayed", "teacherBrand": "Professional LEARNING", "teacherPhone": "0599964422", "prefsKey": "headway-preint-prefs-v4"};
+const TABLES={"read1": {"title": "Reading Passage 1 · Dr. Tariq Mansour: Building a Greener Future", "html": "<p>Dr. Tariq Mansour is a forty-six-year-old Saudi architect who has designed eco-friendly buildings in six different countries. He grew up in a quiet coastal town where his father worked as a car mechanic, and Tariq has loved drawing houses since he was ten years old. In 2004, he moved to London to study architecture, and he lived there for five years before returning home.</p><p>Today, Tariq runs a busy design studio in Riyadh with a workforce of thirty engineers. Because city populations are growing rapidly and air pollution is becoming a serious problem, his company focuses on building a greener economy. “If cities use smarter buildings, they will save half of their energy,” Tariq explains. He often travels to Dubai and Tokyo on business, and he always prefers taking high-speed trains when he visits Europe so he can avoid stressful traffic jams during the morning rush hour.</p><p>Tariq’s schedule is demanding, and he has to attend long meetings with clients every week. However, he believes that busy professionals shouldn’t let work control their private lives. “You mustn’t check work emails at midnight,” he tells his team. “Everyone needs time off to switch off and relax.” As soon as his working week finishes on Thursday afternoon, Tariq turns off his office phone and goes for a long walk with his nephews in the park. He hasn’t taken a holiday abroad since 2022, so next month he plans to take his family on a relaxing trip to the mountains for some peace and quiet.</p>"}, "read2": {"title": "Reading Passage 2 · The Solar CoolBox: An Idea Born in the Desert", "html": "<p>In many hot rural villages, keeping life-saving vaccines and fresh medicine cold used to be almost impossible. Clinics didn’t use to have reliable electricity, and expensive batteries ran out quickly. As a result, many people suffered from preventable illnesses simply because medicines were damaged by the extreme heat.</p><p>In 2018, a young Jordanian engineer named Layla Haddad decided to solve this problem after visiting a remote desert clinic. The journey through the rocky hills was tiring, and she was shocked to see that the clinic’s old refrigerator was completely out of order. Layla spent two years experimenting in her university laboratory. Although her first three designs failed, she refused to give up. Finally, in 2020, she made an exciting discovery: by combining lightweight solar panels with a special cooling gel, she invented the Solar CoolBox.</p><p>The Solar CoolBox is powered completely by sunlight and does not need any wall electricity or disposable batteries. Since 2021, more than 40,000 units have been manufactured in Jordan and exported to clinics across Africa and Asia. Each box is tested carefully by engineers before it leaves the factory so that doctors receive a safe product. In 2024, Layla was awarded an international science prize for her invention. “I used to feel worried that my idea was too simple to succeed,” she says with a smile. “Now I am deeply grateful whenever a nurse sends me a message saying the box helped save a child’s life.”</p>"}};
+const PARTS=[{"id": "reading1", "title": "Reading Passage 1", "stage": "Reading Comprehension", "desc": "Dr. Tariq Mansour (5 MCQs + 5 True/False)", "tasks": [{"kind": "info", "title": "Read Passage 1 carefully", "table": "read1", "html": "<p>Read the passage carefully, then answer <b>10 exam-style questions</b>: <b>Part A</b> (5 Multiple Choice questions with 4 options) and <b>Part B</b> (5 True or False questions). Once you answer each question, the exact <b>text evidence</b> will be highlighted automatically inside the passage!</p><div class='ar-note'>اقرأ القطعة جيداً ثم أجب عن <b>10 أسئلة</b> بنفس تنسيق المذكرة: 5 أسئلة اختيار من متعدد (4 اختيارات) و5 أسئلة صح أو خطأ. فور إجابتك عن كل سؤال، سيتم <b>تظليل جملة الدليل تلقائياً</b> داخل القطعة لتتعلّم كيفية استخراج الإجابة من النص.</div>"}, {"kind": "mcq", "title": "Part A · Multiple Choice Questions", "table": "read1", "items": [{"q": "1. What was Tariq’s father’s occupation when Tariq was growing up?", "options": ["A car mechanic", "An architect", "A university professor", "A train driver"], "a": "A car mechanic", "hint": "Check the second sentence of paragraph 1.", "why": "Paragraph 1 states: 'his father worked as a car mechanic'.", "arWhy": "الفقرة الأولى تذكر أن والده كان يعمل ميكانيكي سيارات (car mechanic).", "ev": "his father worked as a car mechanic"}, {"q": "2. How long did Tariq live in London?", "options": ["For six years", "Since he was ten", "For thirty years", "For five years"], "a": "For five years", "hint": "Look at the last sentence of paragraph 1.", "why": "He moved to London in 2004 and 'lived there for five years'.", "arWhy": "عاش في لندن لمدة خمس سنوات (for five years) قبل عودته.", "ev": "In 2004, he moved to London to study architecture, and he lived there for five years before returning home."}, {"q": "3. Why does Tariq prefer high-speed trains when he visits Europe?", "options": ["To meet his nephews at the station", "To avoid stressful traffic jams during rush hour", "Because he is afraid of flying in planes", "Because train tickets are free for architects"], "a": "To avoid stressful traffic jams during rush hour", "hint": "Check the end of paragraph 2.", "why": "He takes high-speed trains 'so he can avoid stressful traffic jams during the morning rush hour'.", "arWhy": "يفضل القطارات السريعة لتجنب الازدحام المروري المرهق في ساعة الذروة.", "ev": "he always prefers taking high-speed trains when he visits Europe so he can avoid stressful traffic jams during the morning rush hour."}, {"q": "4. According to Tariq, what will happen if cities use smarter buildings?", "options": ["They will close all design studios.", "They will stop building trains.", "They will double their workforce.", "They will save half of their energy."], "a": "They will save half of their energy.", "hint": "Read Tariq’s quote in paragraph 2.", "why": "Tariq says: 'If cities use smarter buildings, they will save half of their energy.'", "arWhy": "قال طارق إن المدن ستوفر نصف طاقتها إذا استخدمت مباني أكثر ذكاءً.", "ev": "“If cities use smarter buildings, they will save half of their energy,”"}, {"q": "5. What does Tariq plan to do next month?", "options": ["Attend a conference in London", "Open a new studio in Tokyo", "Take his family on a relaxing trip to the mountains", "Move permanently to a coastal town"], "a": "Take his family on a relaxing trip to the mountains", "hint": "Look at the very last sentence of the passage.", "why": "Next month he plans 'to take his family on a relaxing trip to the mountains for some peace and quiet'.", "arWhy": "يخطط لاصطحاب عائلته في رحلة هادئة إلى الجبال الشهر القادم.", "ev": "next month he plans to take his family on a relaxing trip to the mountains for some peace and quiet."}]}, {"kind": "mcq", "title": "Part B · True or False Questions", "table": "read1", "options": ["True", "False"], "items": [{"q": "1. Tariq has designed eco-friendly buildings in six different countries.", "a": "True", "why": "Sentence 1 confirms he 'has designed eco-friendly buildings in six different countries'.", "arWhy": "صحيح؛ صمم مباني صديقة للبيئة في ست دول مختلفة.", "ev": "Dr. Tariq Mansour is a forty-six-year-old Saudi architect who has designed eco-friendly buildings in six different countries."}, {"q": "2. Tariq’s design studio in Riyadh employs sixty engineers.", "a": "False", "why": "Paragraph 2 says he has 'a workforce of thirty engineers', not sixty.", "arWhy": "خطأ؛ يعمل لديه 30 مهندساً وليس 60.", "ev": "Today, Tariq runs a busy design studio in Riyadh with a workforce of thirty engineers."}, {"q": "3. Tariq encourages his team to check work emails at midnight.", "a": "False", "why": "He tells his team: 'You mustn’t check work emails at midnight.'", "arWhy": "خطأ؛ بل ينهى فريقه تماماً عن فحص رسائل العمل في منتصف الليل.", "ev": "“You mustn’t check work emails at midnight,” he tells his team."}, {"q": "4. On Thursday afternoons, Tariq turns off his office phone and walks with his nephews.", "a": "True", "why": "Paragraph 3 states that on Thursday afternoon he 'turns off his office phone and goes for a long walk with his nephews'.", "arWhy": "صحيح؛ يغلق هاتف العمل يوم الخميس بعد الظهر ويتمشى مع أبناء إخوته.", "ev": "As soon as his working week finishes on Thursday afternoon, Tariq turns off his office phone and goes for a long walk with his nephews in the park."}, {"q": "5. Tariq goes on holiday abroad every year.", "a": "False", "why": "The text states: 'He hasn’t taken a holiday abroad since 2022.'", "arWhy": "خطأ؛ لم يسافر في إجازة خارجية منذ عام 2022، لذا فهو لا يسافر كل عام.", "ev": "He hasn’t taken a holiday abroad since 2022,"}]}]}, {"id": "reading2", "title": "Reading Passage 2", "stage": "Reading Comprehension", "desc": "The Solar CoolBox (5 MCQs + 5 True/False)", "tasks": [{"kind": "info", "title": "Read Passage 2 carefully", "table": "read2", "html": "<p>Read the second passage carefully, then answer <b>10 exam-style questions</b>: <b>Part A</b> (5 Multiple Choice questions with 4 options) and <b>Part B</b> (5 True or False questions).</p><div class='ar-note'>اقرأ القطعة الثانية جيداً (مستوحاة من موضوعات ومفردات الوحدتين 10 و11) ثم أجب عن الأسئلة العشرة.</div>"}, {"kind": "mcq", "title": "Part A · Multiple Choice Questions", "table": "read2", "items": [{"q": "1. Why were medicines often damaged in hot rural clinics in the past?", "options": ["Clinics lacked reliable electricity and batteries ran out quickly.", "There were no roads to deliver the boxes.", "The nurses didn’t know how to read instructions.", "Doctors forgot to lock the clinic doors."], "a": "Clinics lacked reliable electricity and batteries ran out quickly.", "hint": "Read paragraph 1 carefully.", "why": "Paragraph 1 says clinics 'didn’t use to have reliable electricity, and expensive batteries ran out quickly'.", "arWhy": "لم تكن العيادات تمتلك كهرباء مستقرة وكانت البطاريات الغالية تنفد سريعاً.", "ev": "Clinics didn’t use to have reliable electricity, and expensive batteries ran out quickly."}, {"q": "2. What shocked Layla when she visited the remote desert clinic in 2018?", "options": ["The desert weather was freezing cold.", "The clinic had ten modern solar refrigerators.", "The clinic’s old refrigerator was completely out of order.", "There were no patients in the village."], "a": "The clinic’s old refrigerator was completely out of order.", "hint": "Check the second sentence of paragraph 2.", "why": "She 'was shocked to see that the clinic’s old refrigerator was completely out of order'.", "arWhy": "صُدمت برؤية الثلاجة القديمة في العيادة معطلة تماماً (out of order).", "ev": "she was shocked to see that the clinic’s old refrigerator was completely out of order."}, {"q": "3. How many of Layla’s early designs failed before she succeeded?", "options": ["Two", "Three", "Four", "Five"], "a": "Three", "hint": "Look for the word 'Although' in paragraph 2.", "why": "'Although her first three designs failed, she refused to give up.'", "arWhy": "فشلت تصاميمها الثلاثة الأولى قبل أن تنجح في عام 2020.", "ev": "Although her first three designs failed, she refused to give up."}, {"q": "4. How is the Solar CoolBox powered?", "options": ["By turning a metal handle", "By disposable batteries", "By wall electricity", "Completely by sunlight"], "a": "Completely by sunlight", "hint": "Check the first sentence of paragraph 3.", "why": "'The Solar CoolBox is powered completely by sunlight.'", "arWhy": "يعمل الصندوق بالكامل بالطاقة الشمسية (by sunlight).", "ev": "The Solar CoolBox is powered completely by sunlight"}, {"q": "5. What happened to Layla in 2024?", "options": ["She was awarded an international science prize.", "She started her university experiments.", "She stopped manufacturing the CoolBox.", "She moved to a desert village to work as a nurse."], "a": "She was awarded an international science prize.", "hint": "Check the fourth sentence of paragraph 3.", "why": "'In 2024, Layla was awarded an international science prize for her invention.'", "arWhy": "في عام 2024 حصلت ليلى على جائزة علمية دولية عن اختراعها.", "ev": "In 2024, Layla was awarded an international science prize for her invention."}]}, {"kind": "mcq", "title": "Part B · True or False Questions", "table": "read2", "options": ["True", "False"], "items": [{"q": "1. Layla Haddad invented the Solar CoolBox in 2020.", "a": "True", "why": "Paragraph 2 confirms: 'Finally, in 2020... she invented the Solar CoolBox.'", "arWhy": "صحيح؛ اخترعته في عام 2020 بعد عامين من التجارب.", "ev": "Finally, in 2020, she made an exciting discovery: by combining lightweight solar panels with a special cooling gel, she invented the Solar CoolBox."}, {"q": "2. The Solar CoolBox needs expensive disposable batteries to work.", "a": "False", "why": "Paragraph 3 clearly says it 'does not need any wall electricity or disposable batteries'.", "arWhy": "خطأ؛ لا يحتاج إلى كهرباء أو بطاريات للاستعمال لمرة واحدة.", "ev": "The Solar CoolBox is powered completely by sunlight and does not need any wall electricity or disposable batteries."}, {"q": "3. Over 40,000 units have been manufactured in Jordan since 2021.", "a": "True", "why": "Paragraph 3 states: 'Since 2021, more than 40,000 units have been manufactured in Jordan.'", "arWhy": "صحيح؛ تم تصنيع أكثر من 40,000 وحدة في الأردن منذ عام 2021.", "ev": "Since 2021, more than 40,000 units have been manufactured in Jordan and exported to clinics across Africa and Asia."}, {"q": "4. Layla used to worry that her idea was too simple to succeed.", "a": "True", "why": "She says: 'I used to feel worried that my idea was too simple to succeed.'", "arWhy": "صحيح؛ كانت تقلق سابقاً من أن تكون فكرتها بسيطة أكثر من اللازم.", "ev": "“I used to feel worried that my idea was too simple to succeed,”"}, {"q": "5. The boxes are sent to clinics without being tested first.", "a": "False", "why": "Paragraph 3 says: 'Each box is tested carefully by engineers before it leaves the factory.'", "arWhy": "خطأ؛ يتم اختبار كل صندوق بعناية قبل مغادرة المصنع.", "ev": "Each box is tested carefully by engineers before it leaves the factory so that doctors receive a safe product."}]}]}, {"id": "u7", "title": "Unit 7 · Present Perfect & Relative Pronouns", "stage": "Grammar by Unit (Units 7–11)", "desc": "Present Perfect vs. Past Simple · for/since · just/already/yet · who/which", "tasks": [{"kind": "info", "title": "Unit 7 Grammar Summary · ملخص قواعد الوحدة السابعة", "html": "<div class='boxes'><div class='box'><h3>1. Present Perfect Form</h3><p class='ex'><b>have / has + Past Participle (V3)</b><br>I<b>’ve visited</b> Oman. · She <b>hasn’t finished</b>.<br><b>Have</b> you <b>ever</b> flown? — Yes, I <b>have</b>. (✗ Yes, I’ve.)</p><div class='ar-note'>يتكون المضارع التام من <span class='en'>have / has + التصريف الثالث</span>. يُستخدم للتجارب الحياتية (<span class='en'>ever / never</span>)، أو حدث بدأ في الماضي وما زال مستمراً، أو حدث قريب له أثر الآن (<span class='en'>just / already / yet</span>). لا نستخدم الاختصار في الإجابة القصيرة المثبتة (<span class='en'>Yes, I have</span>).</div></div><div class='box'><h3>2. for vs. since</h3><p class='ex'><b>for</b> + period: for 3 years, for two weeks, for a long time.<br><b>since</b> + starting point: since 2019, since Monday, since I was a child.</p><div class='ar-note'>نستخدم <span class='en'>for</span> مع <b>المدة الزمنية الكاملة</b> (لمدة)، ونستخدم <span class='en'>since</span> مع <b>نقطة بداية الحدث</b> (منذ).</div></div><div class='box'><h3>3. Present Perfect vs. Past Simple</h3><p class='ex'>✓ I <b>bought</b> this car <b>in 2021</b> / <b>two years ago</b>.<br>✓ <b>When did</b> you <b>go</b> to Rome? (✗ When have you been?)<br>✓ How long <b>have</b> you <b>had</b> this car? (✗ do you have)</p><div class='ar-note'>إذا ذُكر <b>زمن ماضٍ محدد ومنتهٍ</b> (<span class='en'>yesterday, last week, ago, in 2018, When...?</span>) نستخدم <b>الماضي البسيط</b> دائماً، وليس المضارع التام.</div></div><div class='box'><h3>4. Relative Pronouns (who / which / that)</h3><p class='ex'>The scientist <b>who</b> discovered it is German.<br>That’s the laptop <b>which / that</b> I bought yesterday.</p><div class='ar-note'>نستخدم <span class='en'>who</span> للعاقل (الأشخاص)، و <span class='en'>which</span> لغير العاقل (الأشياء)، بينما <span class='en'>that</span> تصلح لكليهما في جمل الوصل المعرِّفة.</div></div></div>"}, {"kind": "mcq", "title": "Unit 7 Grammar Practice (10 Questions)", "items": [{"q": "1. My uncle has worked at the national hospital ___ 2016.", "options": ["for", "in", "since", "ago"], "a": "since", "hint": "2016 is a specific starting point in time.", "why": "Use 'since' with a specific starting point (2016).", "arWhy": "عام 2016 نقطة بداية زمنية محددة، لذا نستخدم since."}, {"q": "2. They have known each other ___ nearly fifteen years.", "options": ["ago", "for", "since", "from"], "a": "for", "hint": "Is 'nearly fifteen years' a point in time or a period?", "why": "Use 'for' with a period of time (nearly fifteen years).", "arWhy": "«قرابة 15 عاماً» مدة زمنية كاملة، لذا نستخدم for."}, {"q": "3. “___ have you owned this apartment?” — “Since we got married.”", "options": ["How long", "How many", "How often", "When"], "a": "How long", "hint": "The answer uses 'Since...'.", "why": "Ask about duration up to the present with 'How long + have/has + P.P.'.", "arWhy": "للسؤال عن طول المدة حتى الآن مع المضارع التام نستخدم How long."}, {"q": "4. We ___ our cousins in Amman three months ago.", "options": ["are visiting", "visit", "have visited", "visited"], "a": "visited", "hint": "Notice the finished time expression 'three months ago'.", "why": "'ago' requires the Past Simple (visited).", "arWhy": "وجود ago يدل على زمن ماضٍ منتهٍ، فنستخدم الماضي البسيط visited."}, {"q": "5. It’s already 10 p.m., and the delivery driver hasn’t arrived ___.", "options": ["ever", "yet", "already", "just"], "a": "yet", "hint": "Which adverb goes at the end of negative Present Perfect sentences?", "why": "'yet' is used at the end of negatives and questions in the Present Perfect.", "arWhy": "نستخدم yet في نهاية الجمل المنفية والاستفهامية في المضارع التام."}, {"q": "6. “Has Nadia ever climbed a mountain?” — “Yes, she ___.”", "options": ["hasn't", "is", "did", "has"], "a": "has", "hint": "Match the auxiliary verb in the question ('Has Nadia...?').", "why": "Positive short answer to 'Has she...?' is 'Yes, she has.' (never contracted).", "arWhy": "السؤال بدأ بـ Has، فتكون الإجابة القصيرة المثبتة Yes, she has."}, {"q": "7. When ___ your brother graduate from university?", "options": ["did", "does", "has", "was"], "a": "did", "hint": "'When' asks about a definite finished time in the past.", "why": "Questions with 'When...?' about the past use Past Simple (When did...?).", "arWhy": "السؤال بـ When عن وقت محدد في الماضي يتطلب الماضي البسيط (did + مصدر)."}, {"q": "8. Look! Omar has ___ won the gold medal — he’s still on the track!", "options": ["since", "yet", "ever", "just"], "a": "just", "hint": "Which word means 'a very short time ago'?", "why": "'just' means a moment ago and goes between have/has and the past participle.", "arWhy": "تأتي just بين has والتصريف الثالث لتدل على أن الحدث وقع للتو."}, {"q": "9. That’s the software engineer ___ built our school’s website.", "options": ["whose", "where", "who", "which"], "a": "who", "hint": "A software engineer is a person.", "why": "Use 'who' as a relative pronoun for people.", "arWhy": "نستخدم ضمير الوصل who للإشارة إلى الأشخاص (مهندس البرمجيات)."}, {"q": "10. Have you found the silver key ___ fell out of my pocket?", "options": ["whose", "which", "where", "who"], "a": "which", "hint": "A key is a thing, not a person.", "why": "Use 'which' (or 'that') as a relative pronoun for things.", "arWhy": "نستخدم which لغير العاقل (المفتاح الفضي)."}]}]}, {"id": "u8", "title": "Unit 8 · have to, should, must & Modals", "stage": "Grammar by Unit (Units 7–11)", "desc": "Obligation · No obligation · Advice · Prohibition · Past (had to)", "tasks": [{"kind": "info", "title": "Unit 8 Grammar Summary · ملخص قواعد الوحدة الثامنة", "html": "<div class='boxes'><div class='box'><h3>1. have to / don’t have to</h3><p class='ex'><b>have / has to</b> = strong external rule/law.<br><b>don’t / doesn’t have to</b> = NOT necessary.<br>Past: <b>had to</b> / <b>didn’t have to</b> · <b>Did</b> you <b>have to</b>…?</p><div class='ar-note'>تُعبّر <span class='en'>have to / has to</span> عن إلزام خارجي (قانون أو نظام). أما <span class='en'>don't / doesn't have to</span> فتعني <b>ليس ضرورياً</b> (يمكنك فعله إن شئت). والماضي منها <span class='en'>had to</span>.</div></div><div class='box'><h3>2. should / shouldn’t</h3><p class='ex'>You <b>should</b> rest. · You <b>shouldn’t</b> skip breakfast.<br><b>I don’t think you should</b> buy it. (most common)<br><b>Do you think I should</b> apply?</p><div class='ar-note'>تُستخدم <span class='en'>should / shouldn't</span> للنصيحة وإبداء الرأي، وغالباً تأتي مع <span class='en'>I think / I don't think</span> (الصيغة الأكثر شيوعاً في النفي هي <span class='en'>I don't think you should...</span>).</div></div><div class='box'><h3>3. must vs. mustn’t</h3><p class='ex'>I <b>must</b> call my mum today. (internal necessity)<br>You <b>mustn’t</b> use your phone here. (= NOT allowed!)</p><div class='ar-note'>تُستخدم <span class='en'>must</span> لإلزام قوي نابع من المتحدث أو توصية قوية، أما <span class='en'>mustn't</span> فتعني <b>ممنوع تماماً</b> (وتختلف كلياً عن <span class='en'>don't have to</span> التي تعني غير ضروري).</div></div><div class='box'><h3>4. Golden Rules of Modals</h3><p class='ex'>✓ He <b>must wear</b> a helmet. (✗ musts / must to)<br>✓ <b>Should I</b> leave? (✗ Do I should?)<br>✓ <b>can → could</b> (simple past form for past ability).</p><div class='ar-note'>الأفعال الناقصة (<span class='en'>can, could, must, should, will, might</span>) يأتي بعدها <b>المصدر بدون to</b>، ولا يُضاف لها <span class='en'>-s</span> مع he/she/it، ولا نستخدم معها <span class='en'>do/does</span> في السؤال أو النفي، وصيغة الماضي البسيط للقدرة من <span class='en'>can</span> هي <span class='en'>could</span>.</div></div></div>"}, {"kind": "mcq", "title": "Unit 8 Grammar Practice (10 Questions)", "items": [{"q": "1. All airline passengers ___ show their boarding pass at the gate.", "options": ["might", "don't have to", "have to", "shouldn't"], "a": "have to", "hint": "This is a strict airport rule.", "why": "External rules and regulations use 'have to'.", "arWhy": "هذا قانون وإلزام خارجي في المطار، فنستخدم have to."}, {"q": "2. Entrance to the museum is free on Fridays, so visitors ___ buy a ticket.", "options": ["don't have to", "doesn't have to", "haven't to", "mustn't"], "a": "don't have to", "hint": "It is free, meaning paying is not necessary.", "why": "'don’t have to' expresses absence of obligation (not necessary).", "arWhy": "الدخول مجاني أي ليس ضرورياً شراء تذكرة، فنستخدم don't have to."}, {"q": "3. Look at the warning sign: “Danger! High Voltage.” You ___ touch those wires.", "options": ["should", "have to", "don't have to", "mustn't"], "a": "mustn't", "hint": "Touching the wires is strictly forbidden and dangerous.", "why": "'mustn’t' expresses strong prohibition (not allowed).", "arWhy": "اللمس ممنوع وخطير تماماً، لذا نستخدم mustn't للتحريم والمنع."}, {"q": "4. You look pale and exhausted. I think you ___ take the afternoon off.", "options": ["must to", "shouldn't", "have", "should"], "a": "should", "hint": "The speaker is giving friendly advice with 'I think...'.", "why": "'should + infinitive' gives advice and personal opinion.", "arWhy": "نستخدم should لتقديم النصيحة، خصوصاً مع I think."}, {"q": "5. ___ your sister have to wear a lab coat during chemistry classes?", "options": ["Does", "Is", "Has", "Do"], "a": "Does", "hint": "'your sister' is third-person singular (she).", "why": "Questions with 'have to' use Do/Does: 'Does she have to...?'", "arWhy": "في السؤال مع have to نستخدم Does مع الفاعل المفرد الغائب (your sister)."}, {"q": "6. Last night the power went out, so we ___ finish our project by candlelight.", "options": ["has to", "had to", "must", "have to"], "a": "had to", "hint": "Notice 'Last night' — past tense!", "why": "The past tense of both 'have to' and 'must' is 'had to'.", "arWhy": "الجملة في الماضي (Last night)، والماضي من have to هو had to."}, {"q": "7. I ___ you should buy that second-hand car — the engine sounds terrible.", "options": ["don't think", "am not thinking", "think not", "not think"], "a": "don't think", "hint": "How do we introduce negative advice with 'should'?", "why": "'I don’t think you should...' is the standard and most natural way to give negative advice in English.", "arWhy": "الصيغة القياسية والأكثر شيوعاً لتقديم نصيحة بالنفي في الإنجليزية هي I don't think you should..."}, {"q": "8. A professional chef ___ wash his hands before touching any food.", "options": ["should to", "have to", "has to", "musts"], "a": "has to", "hint": "Singular subject ('A professional chef') + rule.", "why": "he/she/it takes 'has to'; modal verbs never take 'to' or '-s'.", "arWhy": "الفاعل مفرد (A professional chef) فنستخدم has to، بينما should to و musts صيغ خاطئة."}, {"q": "9. “Did you have to wait long at the embassy?” — “No, I ___.”", "options": ["hadn't", "didn't", "haven't", "mustn't"], "a": "didn't", "hint": "Look at the first word of the question ('Did...').", "why": "Short answers to 'Did you have to...?' use 'did / didn’t'.", "arWhy": "السؤال بدأ بـ Did، فتكون الإجابة القصيرة المنفية No, I didn't."}, {"q": "10. When Tariq was only five years old, he ___ swim across the whole pool.", "options": ["can", "must", "could", "should"], "a": "could", "hint": "We need the past tense modal for ability.", "why": "'could' is the simple past form of 'can' for past ability.", "arWhy": "الفعل الناقص can له صيغة ماضٍ بسيط للقدرة هي could (عندما كان عمره خمس سنوات)."}]}]}, {"id": "u9", "title": "Unit 9 · First Conditional, Time Clauses & will", "stage": "Grammar by Unit (Units 7–11)", "desc": "if + Present Simple, will · when/as soon as/until · Prepositional phrases", "tasks": [{"kind": "info", "title": "Unit 9 Grammar Summary · ملخص قواعد الوحدة التاسعة", "html": "<div class='boxes'><div class='box'><h3>1. First Conditional</h3><p class='ex'><b>If + Present Simple, will / won’t + infinitive</b><br>If it <b>rains</b>, we<b>’ll stay</b> indoors.<br>What <b>will</b> you <b>do</b> if you <b>miss</b> the train?</p><div class='ar-note'>تُستخدم الحالة الشرطية الأولى لشرط محتمل ونتيجة متوقعة في المستقبل. <b>انتبه:</b> لا نضع <span class='en'>will</span> أبداً بعد <span class='en'>if</span> بل نستخدم المضارع البسيط.</div></div><div class='box'><h3>2. Time Clauses (Future Meaning)</h3><p class='ex'><b>when / while / as soon as / before / after / until + Present Simple</b><br>I’ll text you <b>as soon as I land</b>. (✗ will land)<br>Stay here <b>until the storm stops</b>. (✗ will stop)</p><div class='ar-note'>بعد أدوات الربط الزمنية (<span class='en'>when, while, as soon as, before, after, until</span>) نستخدم <b>المضارع البسيط</b> حتى لو كان المعنى في المستقبل، ولا نستخدم <span class='en'>will</span> بعدها مطلقاً.</div></div><div class='box'><h3>3. Uses of will</h3><p class='ex'>1) Instant decision: “The bag is heavy.” — “I<b>’ll carry</b> it!”<br>2) Future fact / prediction: Tomorrow’s weather <b>will be</b> sunny.</p><div class='ar-note'>نستخدم <span class='en'>will</span> لقرار سريع يُتخذ لحظة الكلام، أو للتعبير عن حقيقة أو توقع مستقبلي محايد.</div></div><div class='box'><h3>4. Useful Prepositions (Unit 9)</h3><p class='ex'><b>by</b> train / bus / mistake · <b>on</b> business / TV / time<br><b>in</b> time · <b>for</b> a walk · <b>at</b> the moment</p><div class='ar-note'>احفظ حروف الجر الثابتة في الوحدة: <span class='en'>by train/mistake</span> (بواسطة/بالخطأ)، <span class='en'>on business/TV/time</span> (في رحلة عمل/على التلفاز/في الموعد)، <span class='en'>in time</span> (قبل فوات الأوان).</div></div></div>"}, {"kind": "mcq", "title": "Unit 9 Grammar Practice (10 Questions)", "items": [{"q": "1. If the factory reduces its emissions, the city air ___ much cleaner.", "options": ["became", "becomes", "will become", "is becoming"], "a": "will become", "hint": "First conditional result clause: will + infinitive.", "why": "If + Present Simple (reduces) → will + infinitive (will become).", "arWhy": "جملة جواب الشرط في الحالة الأولى تتكون من will + المصدر (will become)."}, {"q": "2. Call me as soon as your flight ___ in Riyadh.", "options": ["will land", "lands", "landed", "is going to land"], "a": "lands", "hint": "Never use 'will' directly after 'as soon as'.", "why": "Time clauses (as soon as / when / until) take Present Simple for future meaning.", "arWhy": "بعد as soon as نستخدم المضارع البسيط (lands) وليس will حتى لو كان المعنى مستقبلياً."}, {"q": "3. Please stay in the waiting room until the doctor ___ your name.", "options": ["calls", "calling", "will call", "called"], "a": "calls", "hint": "'until' introduces a time clause.", "why": "Use Present Simple ('calls') after 'until' when referring to the future.", "arWhy": "أداة الربط الزمنية until يتبعها مضارع بسيط (calls) للإشارة إلى المستقبل."}, {"q": "4. “Someone is knocking at the front door.” — “Don’t get up, I ___ open it.”", "options": ["was", "'m", "'ll", "do"], "a": "'ll", "hint": "This is a quick decision made at the moment of speaking.", "why": "Use 'will ('ll)' for an instant decision or offer made right now.", "arWhy": "قرار فوري اتُّخذ لحظة الكلام، لذا نستخدم 'll (will)."}, {"q": "5. What ___ if the hotel loses our reservation?", "options": ["will do we", "will we do", "are we doing", "did we do"], "a": "will we do", "hint": "Check the word order of a First Conditional question: What + will + subject + verb.", "why": "First conditional question: What will + subject + infinitive + if + Present Simple?", "arWhy": "ترتيب السؤال في جواب الشرط للحالة الأولى: What will we do...?"}, {"q": "6. If you ___ wear a warm jacket tonight, you’ll catch a cold.", "options": ["don't", "didn't", "aren't", "won't"], "a": "don't", "hint": "Use Present Simple negative inside the if-clause.", "why": "Negative Present Simple in the if-clause: 'If you don’t wear...'.", "arWhy": "في جملة فعل الشرط بعد if نستخدم النفي في المضارع البسيط (don't) وليس won't."}, {"q": "7. Make sure you lock all the windows before you ___ the office.", "options": ["leaving", "will leave", "left", "leave"], "a": "leave", "hint": "'before' is a time conjunction.", "why": "Use Present Simple ('leave') after 'before' for future time.", "arWhy": "بعد before نستخدم المضارع البسيط (leave) للدلالة على المستقبل."}, {"q": "8. While we are staying in Cairo next week, we ___ the Grand Museum.", "options": ["visited", "will visit", "visit", "have visited"], "a": "will visit", "hint": "The main clause expresses a future action.", "why": "Time clause (While we are staying...) + main clause with 'will visit'.", "arWhy": "جملة While جاءت بالمضارع المستمر مع معنى المستقبل، فتكون الجملة الرئيسية في المستقبل باستخدام will visit."}, {"q": "9. Sorry! I deleted your document ___ mistake.", "options": ["at", "on", "in", "by"], "a": "by", "hint": "Fixed prepositional phrase meaning 'accidentally'.", "why": "The correct fixed phrase is 'by mistake'.", "arWhy": "التعبير الثابت بمعنى «عن طريق الخطأ» هو by mistake."}, {"q": "10. Our CEO isn’t in Jeddah today; she has flown to Singapore ___ business.", "options": ["at", "in", "on", "by"], "a": "on", "hint": "Which preposition from Unit 9 goes with 'business' for work trips?", "why": "The standard Unit 9 phrase for work trips is 'on business'.", "arWhy": "التعبير المقرر في الوحدة التاسعة بمعنى «في رحلة عمل» هو on business."}]}]}, {"id": "u10", "title": "Unit 10 · Verb Patterns, used to, Infinitives & so/such", "stage": "Grammar by Unit (Units 7–11)", "desc": "to + inf. vs -ing · make/let · used to · so/such · -ed/-ing adjectives", "tasks": [{"kind": "info", "title": "Unit 10 Grammar Summary · ملخص قواعد الوحدة العاشرة", "html": "<div class='boxes'><div class='box'><h3>1. Verb Patterns</h3><p class='ex'><b>+ to + inf.:</b> decide, manage, refuse, offer, promise, try, expect<br><b>+ -ing:</b> enjoy, avoid, mind, look forward to, go + -ing (go skiing)<br><b>make / let + sb + inf. (no to):</b> He <b>made me wait</b>.</p><div class='ar-note'>احفظ أنماط الأفعال: أفعال يتبعها <span class='en'>to + المصدر</span> (مثل decide, manage, promise)، وأفعال يتبعها <span class='en'>-ing</span> (مثل enjoy, avoid, mind, look forward to)، أما <span class='en'>make / let</span> فيتبعها مفعول ثم <b>المصدر بدون to</b>.</div></div><div class='box'><h3>2. used to (Past Habits / States)</h3><p class='ex'>I <b>used to live</b> in Taif. · She <b>didn’t use to</b> drive.<br><b>Did</b> you <b>use to</b> play tennis? (no -d after did/didn’t!)<br>One single past event → Past Simple only (✗ used to).</p><div class='ar-note'>تُستخدم <span class='en'>used to + المصدر</span> لعادة أو حالة كانت في الماضي وانتهت الآن. لاحظ حذف حرف <span class='en'>d</span> في النفي والسؤال (<span class='en'>didn't use to / Did... use to</span>)، ولا تُستخدم لحدث وقع مرة واحدة فقط في الماضي.</div></div><div class='box'><h3>3. Infinitives (Purpose, Adj, Wh-, Compounds)</h3><p class='ex'>Purpose: I went out <b>to buy</b> bread. (✗ for buy)<br>Adjective: It’s easy <b>to learn</b>. · Wh-: I don’t know what <b>to say</b>.<br>Compounds: Have something <b>to eat</b>. · nowhere <b>to sit</b>.</p><div class='ar-note'>نستخدم <span class='en'>to + المصدر</span> لبيان الغرض (بمعنى لكي)، وبعد الصفات (<span class='en'>hard/important/pleased to</span>)، وبعد كلمات الاستفهام (<span class='en'>how/where/what to</span>)، وبعد (<span class='en'>something/nothing/nowhere to</span>).</div></div><div class='box'><h3>4. so / such & -ed / -ing Adjectives</h3><p class='ex'><b>so</b> + adj · <b>so many</b> + plural · <b>so much</b> + uncount<br><b>such a/an</b> + adj + singular noun · <b>such</b> + adj + plural/uncount<br><b>-ed</b> = person’s feeling (bored) · <b>-ing</b> = thing causing it (boring)</p><div class='ar-note'>تأتي <span class='en'>so</span> قبل الصفة فقط، بينما <span class='en'>such (a/an)</span> قبل <b>الصفة + الاسم</b>. وصفات <span class='en'>-ed</span> تصف شعور الشخص، بينما صفات <span class='en'>-ing</span> تصف الشيء المسبب للشعور.</div></div></div>"}, {"kind": "mcq", "title": "Unit 10 Grammar Practice (10 Questions)", "items": [{"q": "1. After three hours of searching, the hikers finally managed ___ the main road.", "options": ["to find", "found", "find", "finding"], "a": "to find", "hint": "'manage' is followed by to + infinitive.", "why": "Verb pattern: manage + to + infinitive.", "arWhy": "الفعل manage يتبعه دائماً to + المصدر (managed to find)."}, {"q": "2. Experienced drivers avoid ___ too close to large trucks on the highway.", "options": ["drove", "drive", "to drive", "driving"], "a": "driving", "hint": "Which verb pattern follows 'avoid'?", "why": "'avoid' is always followed by the -ing form (avoid driving).", "arWhy": "الفعل avoid يتبعه الفعل مضافاً إليه -ing دائماً (avoid driving)."}, {"q": "3. Our strict coach made all the players ___ five laps around the stadium.", "options": ["ran", "to run", "run", "running"], "a": "run", "hint": "Remember the rule for 'make / let + somebody + ...'.", "why": "make + somebody + infinitive WITHOUT 'to' (made them run).", "arWhy": "قاعدة make + مفعول تتطلب المصدر بدون to (run)."}, {"q": "4. Did your grandparents ___ live in a traditional mud house?", "options": ["used to", "uses to", "using to", "use to"], "a": "use to", "hint": "Look at 'Did' at the start of the question.", "why": "After 'Did' or 'didn’t', drop the -d: 'Did ... use to ...?'", "arWhy": "بعد Did في السؤال نحذف حرف d فتصبح الصيغة use to."}, {"q": "5. Sami is taking an evening computer course ___ improve his coding skills.", "options": ["to", "for to", "improving", "for"], "a": "to", "hint": "How do we express purpose (answering 'Why?') in English?", "why": "Use the infinitive of purpose: 'to + infinitive' (never 'for + inf.').", "arWhy": "للتعبير عن الغرض (لكي) نستخدم to + المصدر، ولا نستخدم for قبل الفعل."}, {"q": "6. Could you show me how ___ this new espresso machine?", "options": ["to use", "using", "used", "use"], "a": "to use", "hint": "Question word ('how') + ...?", "why": "After question words (how, what, where, who) we use 'to + infinitive'.", "arWhy": "بعد كلمات الاستفهام مثل how و what و where نستخدم to + المصدر."}, {"q": "7. I’m really looking forward to ___ my cousins during Eid.", "options": ["saw", "seeing", "see", "to see"], "a": "seeing", "hint": "'to' in 'look forward to' is a preposition!", "why": "'look forward to' is always followed by verb + -ing (seeing).", "arWhy": "التعبير look forward to يتبعه دائماً فعل ينتهي بـ -ing (seeing)."}, {"q": "8. It was ___ stormy night that all flights were cancelled.", "options": ["such", "so much", "so", "such a"], "a": "such a", "hint": "'stormy night' is a singular countable noun phrase.", "why": "Use 'such a/an + adjective + singular countable noun'.", "arWhy": "لأن stormy night اسم مفرد معدود مسبوق بصفة، نستخدم such a."}, {"q": "9. There was ___ traffic on the bridge that we nearly missed our flight.", "options": ["such a", "so", "so much", "so many"], "a": "so much", "hint": "Is 'traffic' countable or uncountable?", "why": "Use 'so much' before uncountable nouns like 'traffic' or 'money' (never 'such a').", "arWhy": "كلمة traffic (حركة المرور) غير معدودة ولا تقبل a، لذا نستخدم معها so much."}, {"q": "10. The documentary about deep-sea volcanoes was truly ___.", "options": ["amazed", "fascinating", "fascinated", "frightened"], "a": "fascinating", "hint": "We are describing the documentary (the thing causing the feeling).", "why": "Use an -ing adjective ('fascinating') to describe a thing or experience.", "arWhy": "نصف الفيلم الوثائقي (المسبب للشعور) فنختار الصفة المنتهية بـ -ing وهي fascinating."}]}]}, {"id": "u11", "title": "Unit 11 · The Passive & Linking Words", "stage": "Grammar by Unit (Units 7–11)", "desc": "Present / Past / Present Perfect Passive · although, because, so, however", "tasks": [{"kind": "info", "title": "Unit 11 Grammar Summary · ملخص قواعد الوحدة الحادية عشرة", "html": "<div class='boxes'><div class='box'><h3>1. Present Simple Passive</h3><p class='ex'><b>am / is / are + Past Participle (V3)</b><br>Coffee <b>is grown</b> in Yemen.<br>Thousands of phones <b>are made</b> every day.</p><div class='ar-note'>المبني للمجهول في المضارع البسيط (للحقائق والعادات): <span class='en'>is / are + التصريف الثالث</span>.</div></div><div class='box'><h3>2. Past Simple Passive</h3><p class='ex'><b>was / were + Past Participle (V3)</b><br>The telephone <b>was invented</b> in 1876.<br>When <b>were</b> the pyramids <b>built</b>?</p><div class='ar-note'>المبني للمجهول في الماضي البسيط (مع تواريخ ماضية مثل <span class='en'>in 1876, yesterday</span>): <span class='en'>was / were + التصريف الثالث</span>.</div></div><div class='box'><h3>3. Present Perfect & Future Passive</h3><p class='ex'><b>has / have been + V3:</b> Millions of copies <b>have been sold</b> since 2020.<br><b>will be + V3:</b> Solar cars <b>will be used</b> widely in the future.</p><div class='ar-note'>في المضارع التام المجهول نستخدم <span class='en'>has/have been + V3</span> (مع <span class='en'>since / for</span>)، وفي المستقبل المجهول <span class='en'>will be + V3</span>.</div></div><div class='box'><h3>4. Linking Words</h3><p class='ex'><b>because</b> → reason · <b>so</b> → result<br><b>Although</b> + clause, clause (contrast)<br>Sentence 1. <b>However,</b> sentence 2. (contrast after a full stop)</p><div class='ar-note'><span class='en'>because</span> للسبب، و<span class='en'>so</span> للنتيجة، و<span class='en'>although</span> للتناقض داخل جملة واحدة، أما <span class='en'>However,</span> فللتناقض في بداية جملة جديدة بعد النقطة.</div></div></div>"}, {"kind": "mcq", "title": "Unit 11 Grammar Practice (10 Questions)", "items": [{"q": "1. Fresh dates ___ in Al-Qassim and exported to many countries every year.", "options": ["are grown", "were growing", "grew", "grow"], "a": "are grown", "hint": "Dates receive the action, and 'every year' signals Present Simple.", "why": "Present Simple Passive (plural): 'are + past participle' (are grown).", "arWhy": "التمور لا تزرع نفسها بل تُزرع، ومع every year نستخدم المضارع البسيط المجهول: are grown."}, {"q": "2. The Mona Lisa ___ by Leonardo da Vinci in the early sixteenth century.", "options": ["has painted", "painted", "is painted", "was painted"], "a": "was painted", "hint": "Passive voice (the painting received the action) + finished past time.", "why": "Past Simple Passive (singular): 'was painted'.", "arWhy": "مع الفاعل المفرد الذي وقع عليه الفعل (لوحة الموناليزا) وزمن ماضٍ منتهٍ نستخدم was painted."}, {"q": "3. Over two million electric cars ___ worldwide since 2022.", "options": ["are sold", "were selling", "have been sold", "have sold"], "a": "have been sold", "hint": "Look at 'since 2022' + passive meaning.", "why": "'since 2022' needs Present Perfect Passive: 'have been + P.P.'", "arWhy": "وجود since 2022 مع المبني للمجهول يتطلب المضارع التام المجهول: have been sold."}, {"q": "4. Where ___ the first printing press built in the 15th century?", "options": ["is", "did", "were", "was"], "a": "was", "hint": "'the first printing press' is singular + past passive question.", "why": "Past Passive question with singular subject: 'Where was ... built?'", "arWhy": "سؤال مبني للمجهول في الماضي مع مفرد (the first printing press) نستخدم was."}, {"q": "5. How many smartphones ___ produced in that factory every week?", "options": ["have", "are", "do", "was"], "a": "are", "hint": "'every week' + plural subject ('smartphones') + passive ('produced').", "why": "Present Simple Passive question (plural): 'are ... produced'.", "arWhy": "سؤال في المضارع البسيط المجهول مع الجمع (smartphones) فنستخدم are."}, {"q": "6. Our exam results ___ posted online tomorrow morning.", "options": ["were", "will post", "will be", "are been"], "a": "will be", "hint": "Notice 'tomorrow morning' + past participle 'posted'.", "why": "Future Passive: 'will be + past participle' (will be posted).", "arWhy": "المستقبل المبني للمجهول مع tomorrow يتكون من will be + التصريف الثالث."}, {"q": "7. ___ the bridge was built over 500 years ago, it is still used by trucks today.", "options": ["So", "Although", "However", "Because"], "a": "Although", "hint": "The two clauses show contrast within one sentence.", "why": "'Although' introduces a contrasting clause at the start of a sentence.", "arWhy": "هناك تناقض بين قِدم الجسر واستخدامه حتى اليوم داخل جملة واحدة، فنستخدم Although."}, {"q": "8. The flight was cancelled ___ a severe sandstorm hit the airport.", "options": ["because", "however", "although", "so"], "a": "because", "hint": "The sandstorm is the REASON for the cancellation.", "why": "Use 'because' to introduce a reason.", "arWhy": "العاصفة الرملية هي سبب إلغاء الرحلة، فنستخدم because."}, {"q": "9. My laptop battery died during the trip, ___ I couldn’t send the report.", "options": ["however", "although", "because", "so"], "a": "so", "hint": "Not sending the report is the RESULT.", "why": "Use 'so' after a comma to introduce a result.", "arWhy": "عدم إرسال التقرير هو نتيجة لنفاد البطارية، لذا نستخدم so."}, {"q": "10. The medicine was very effective. ___, it was too expensive for rural clinics.", "options": ["Because", "However", "So", "Although"], "a": "However", "hint": "It comes at the beginning of a new sentence followed by a comma.", "why": "'However,' links two contrasting sentences after a full stop.", "arWhy": "تأتي However في بداية جملة جديدة بعد النقطة ومتبوعة بفاصلة للتعبير عن التناقض."}]}]}, {"id": "vocab", "title": "Vocabulary Review (Units 7–11)", "stage": "Vocabulary Bank", "desc": "20 exam-style 4-option MCQs covering Units 7 to 11", "tasks": [{"kind": "info", "title": "Vocabulary Coverage · نطاق المفردات (الوحدات 7–11)", "html": "<p>This section tests <b>20 essential vocabulary items</b> across Units 7–11: word pairs & family/jobs (U7), jobs, collocations & compound nouns (U8), economy, travel & hot verbs (U9), feelings, adventure & formal expressions (U10), and inventions, collocations, public signs & words with multiple meanings (U11).</p><div class='ar-note'>يتضمن هذا القسم <b>20 سؤالاً جديداً تماماً</b> (4 اختيارات لكل سؤال) تغطي جميع مفردات الوحدات من 7 إلى 11: أزواج الكلمات، الوظائف، الأسماء المركبة، المتلازمات اللفظية، الصفات، الإشارات العامة، والكلمات متعددة المعاني.</div>"}, {"kind": "mcq", "title": "Comprehensive Vocabulary Practice (20 Questions)", "items": [{"q": "1. After three hours stuck in heavy snow, the rescuers brought the lost hikers back safe and ___.", "options": ["sound", "quiet", "fortune", "pepper"], "a": "sound", "hint": "Unit 7 word pair meaning 'unharmed'.", "why": "'safe and sound' = safe and completely unharmed.", "arWhy": "الزوج اللفظي الصحيح هو safe and sound (سالم ومعافى)."}, {"q": "2. My brother’s eight-year-old daughter is my favourite ___.", "options": ["bride", "niece", "aunt", "nephew"], "a": "niece", "hint": "Brother's or sister's daughter.", "why": "Your brother’s or sister’s daughter is your 'niece' (son = nephew).", "arWhy": "بنت الأخ أو الأخت تُسمى niece، بينما الابن يُسمى nephew."}, {"q": "3. Climbing K2 in winter takes incredible strength, so only an experienced ___ should attempt it.", "options": ["mountaineer", "librarian", "receptionist", "bridegroom"], "a": "mountaineer", "hint": "A person who climbs high mountains.", "why": "A 'mountaineer' is a person who climbs mountains.", "arWhy": "متسلق الجبال يُسمى mountaineer."}, {"q": "4. After waiting in the freezing rain for forty minutes, the airport shuttle arrived ___.", "options": ["at last", "together", "nearly", "of course"], "a": "at last", "hint": "Idiom meaning 'finally, after a long wait'.", "why": "'at last' means finally, especially after waiting a long time.", "arWhy": "التعبير at last يعني «أخيراً» بعد انتظار طويل."}, {"q": "5. My car was making a strange noise, so I left it with a ___ to check the brakes.", "options": ["dentist", "lawyer", "mechanic", "decorator"], "a": "mechanic", "hint": "Who repairs cars and engines?", "why": "A 'mechanic' repairs vehicles and engines.", "arWhy": "الميكانيكي (mechanic) هو المختص بإصلاح السيارات."}, {"q": "6. We left our rented van in the multi-storey ___ right next to the hospital.", "options": ["travel card", "traffic lights", "post office", "car park"], "a": "car park", "hint": "Compound noun: a place where vehicles are parked.", "why": "A 'car park' is a building or area for parking cars.", "arWhy": "موقف السيارات متعدد الطوابق يُسمى car park."}, {"q": "7. Since he stopped walking to work and started eating fast food daily, his health has started to ___.", "options": ["go downhill", "take his time", "get on with", "switch off"], "a": "go downhill", "hint": "Idiom meaning 'get worse and worse'.", "why": "'go downhill' means to gradually become worse in quality or health.", "arWhy": "التعبير go downhill يعني «يتدهور أو يسوء تدريجياً»."}, {"q": "8. Before you sign a three-year contract, read every page carefully and ___ your time.", "options": ["make", "do", "take", "lose"], "a": "take", "hint": "Idiom meaning 'don't rush'.", "why": "'take your time' = don’t hurry.", "arWhy": "التعبير الصحيح هو take your time (خذ وقتك ولا تستعجل)."}, {"q": "9. Because of thick fog at Heathrow, our evening flight to Jeddah was ___ by two hours.", "options": ["industrial", "delayed", "crowded", "polluted"], "a": "delayed", "hint": "Late / postponed because of weather.", "why": "'delayed' means happening later than planned.", "arWhy": "كلمة delayed تعني «متأخرة» عن موعدها المحدد."}, {"q": "10. Could you please ___ me a favour and water my plants while I’m in Abha?", "options": ["do", "get", "make", "take"], "a": "do", "hint": "Hot verb collocation with 'a favour'.", "why": "We always say 'do someone a favour'.", "arWhy": "المتلازمة اللفظية الصحيحة هي do someone a favour (يصنع معروفاً / يقدم خدمة)."}, {"q": "11. I’m travelling with my wife, so we’d like to book a ___ with a sea view.", "options": ["buffet car", "single room", "wake-up call", "double room"], "a": "double room", "hint": "A hotel room for two people.", "why": "A 'double room' is a hotel room for two people.", "arWhy": "غرفة الفندق المخصصة لشخصين تُسمى double room."}, {"q": "12. Saudi Arabia and other nations are investing heavily in solar power to build a ___.", "options": ["traffic jam", "green economy", "rush hour", "single room"], "a": "green economy", "hint": "An environmentally friendly economy.", "why": "A 'green economy' reduces pollution and protects the environment.", "arWhy": "الاقتصاد الصديق للبيئة يُسمى green economy."}, {"q": "13. I was really ___ when the neighbour’s dog barked outside my window at 3 a.m.", "options": ["exciting", "grateful", "annoyed", "annoying"], "a": "annoyed", "hint": "How the speaker FELT (-ed adjective).", "why": "'annoyed' (-ed) describes a person’s feeling of irritation.", "arWhy": "تصف شعور الشخص بالانزعاج، فنستخدم الصفة المنتهية بـ -ed وهي annoyed."}, {"q": "14. Without clean water or shade, it is almost impossible to ___ in the open desert for more than two days.", "options": ["hitchhike", "refuse", "rhyme", "survive"], "a": "survive", "hint": "Verb meaning 'stay alive in difficult conditions'.", "why": "'survive' means to continue to live in a dangerous situation.", "arWhy": "الفعل survive يعني «ينجو أو يبقى على قيد الحياة»."}, {"q": "15. When writing a formal email that begins with “Dear Dr. Al-Harbi”, you should finish with ___.", "options": ["Yours faithfully", "See you later", "Take care", "Yours sincerely"], "a": "Yours sincerely", "hint": "We know the recipient's name (Dr. Al-Harbi).", "why": "Use 'Yours sincerely' when you know the person’s name ('Yours faithfully' is for Dear Sir/Madam).", "arWhy": "عند ذكر اسم المرسل إليه في الرسالة الرسمية نختم بـ Yours sincerely، أما مع Dear Sir/Madam فنستخدم Yours faithfully."}, {"q": "16. Which of the following words rhymes with “height”?", "options": ["weight", "heat", "night", "eight"], "a": "night", "hint": "Say 'height' (/haɪt/) out loud and match the ending sound.", "why": "'height' (/haɪt/) rhymes with 'night' (/naɪt/).", "arWhy": "كلمة height تنطق /haɪt/ فتتطابق قافيتها مع night."}, {"q": "17. The airport announcement warned travellers never to leave their suitcases ___.", "options": ["preventable", "unattended", "fair", "engaged"], "a": "unattended", "hint": "A public-sign word meaning 'left alone without anyone watching'.", "why": "'unattended' means not being watched or looked after.", "arWhy": "كلمة unattended تعني «مهملة / بدون مراقبة» وتستخدم في تحذيرات المطارات."}, {"q": "18. If I tell you about my new job offer, can you promise to ___ a secret?", "options": ["make", "tell", "keep", "lose"], "a": "keep", "hint": "Collocation: not tell anyone else.", "why": "The correct collocation is 'keep a secret'.", "arWhy": "المتلازمة اللفظية الصحيحة بمعنى «يكتم سراً» هي keep a secret."}, {"q": "19. The ticket machine at the metro entrance has a sign on it saying “___”, so we must pay at the desk.", "options": ["ENGAGED", "QUEUE THIS SIDE", "NO WAY", "OUT OF ORDER"], "a": "OUT OF ORDER", "hint": "Sign meaning a machine is broken / not working.", "why": "'OUT OF ORDER' means a machine is broken and cannot be used.", "arWhy": "عبارة OUT OF ORDER تعني أن الجهاز معطل وخارج الخدمة."}, {"q": "20. We got completely lost in the old market because we took a wrong turn and ___ our way.", "options": ["kept", "lost", "dropped", "told"], "a": "lost", "hint": "Collocation meaning 'couldn't find the right road'.", "why": "The collocation is 'lose your way' (past: lost our way).", "arWhy": "نقول lose one's way (ماضيها lost our way) بمعنى يضل الطريق."}]}]}, {"id": "mock", "title": "Final Mock Exam", "stage": "Final Assessment", "desc": "30 mixed exam-style MCQs (25 Grammar + 5 Vocabulary) · Earn all 6 stamps!", "mission": true, "tasks": [{"kind": "info", "title": "Final Mock Exam Instructions · تعليمات الاختبار التجريبي النهائي", "html": "<p>Welcome to the <b>Final Mock Exam</b>! You will answer <b>30 mixed multiple-choice questions</b> (5 questions per stage: Unit 7, Unit 8, Unit 9, Unit 10, Unit 11, and Vocabulary U7–11). Complete every 5-question block to unlock its green <b>Stamp</b> at the top!</p><div class='ar-note'>هذا هو <b>الاختبار التجريبي الشامل</b>: 30 سؤالاً منوعاً (25 سؤال قواعد + 5 أسئلة مفردات، 4 اختيارات لكل سؤال) مقسمة إلى 6 محطات. عند إنهاء كل 5 أسئلة ستحصل على <b>ختم أخضر (Stamp)</b> في شريط المحطات أعلى البطاقة!</div>"}, {"kind": "mcq", "title": "Mock Exam · Unit 7 (1/5)", "stop": 0, "q": "1. My sister ___ in Jeddah since she finished her medical degree.", "options": ["is living", "lived", "has lived", "lives"], "a": "has lived", "hint": "'since + past event' continues until now.", "why": "Use Present Perfect with 'since' for actions continuing to the present.", "arWhy": "مع since واستمرار الحدث حتى الآن نستخدم المضارع التام has lived."}, {"kind": "mcq", "title": "Mock Exam · Unit 7 (2/5)", "stop": 0, "q": "2. When ___ you first meet your business partner?", "options": ["were", "have", "do", "did"], "a": "did", "hint": "'When' asks for a specific past time.", "why": "Questions with 'When' about the past take Past Simple (did).", "arWhy": "السؤال بـ When عن زمن ماضٍ محدد يتطلب الماضي البسيط (did)."}, {"kind": "mcq", "title": "Mock Exam · Unit 7 (3/5)", "stop": 0, "q": "3. Have you ___ eaten authentic Japanese ramen?", "options": ["since", "ever", "ago", "yet"], "a": "ever", "hint": "Used in questions about life experience.", "why": "'ever' is used in Present Perfect questions about life experiences.", "arWhy": "نستخدم ever في أسئلة المضارع التام للسؤال عن التجارب السابقة."}, {"kind": "mcq", "title": "Mock Exam · Unit 7 (4/5)", "stop": 0, "q": "4. “Have your parents arrived from Riyadh yet?” — “Yes, they ___.”", "options": ["have", "were", "did", "are"], "a": "have", "hint": "Match the auxiliary 'Have'.", "why": "Short answer to 'Have they...?' is 'Yes, they have.'", "arWhy": "الإجابة القصيرة لسؤال يبدأ بـ Have هي Yes, they have."}, {"kind": "mcq", "title": "Mock Exam · Unit 7 (5/5)", "stop": 0, "stamp": true, "q": "5. Is that the journalist ___ interviewed the minister yesterday?", "options": ["where", "which", "who", "whose"], "a": "who", "hint": "A journalist is a person.", "why": "Use 'who' for people.", "arWhy": "الصحفي عاقل، فنستخدم ضمير الوصل who."}, {"kind": "mcq", "title": "Mock Exam · Unit 8 (1/5)", "stop": 1, "q": "6. My brother works from home, so he ___ wear a suit and tie every day.", "options": ["mustn't", "don't have to", "hasn't to", "doesn't have to"], "a": "doesn't have to", "hint": "Third-person singular ('he') + not necessary.", "why": "Use 'doesn’t have to' with he/she/it when something is not necessary.", "arWhy": "مع الفاعل المفرد الغائب (he) لبيان عدم الضرورة نستخدم doesn't have to."}, {"kind": "mcq", "title": "Mock Exam · Unit 8 (2/5)", "stop": 1, "q": "7. Passengers ___ leave their seatbelts unfastened while the plane is taking off.", "options": ["haven't to", "should", "mustn't", "don't have to"], "a": "mustn't", "hint": "Strict safety prohibition.", "why": "'mustn’t' expresses strong prohibition (not allowed).", "arWhy": "فك حزام الأمان أثناء الإقلاع ممنوع تماماً، لذا نستخدم mustn't."}, {"kind": "mcq", "title": "Mock Exam · Unit 8 (3/5)", "stop": 1, "q": "8. Your cough sounds really bad. You ___ go outside in this freezing wind.", "options": ["must", "shouldn't", "have to", "don't have to"], "a": "shouldn't", "hint": "Negative advice to a friend.", "why": "'shouldn’t' gives negative advice (telling someone what is not a good idea).", "arWhy": "نستخدم shouldn't لتقديم نصيحة بعدم فعل شيء ما."}, {"kind": "mcq", "title": "Mock Exam · Unit 8 (4/5)", "stop": 1, "q": "9. “___ you have to pay extra for your suitcase at the airport yesterday?” — “Yes, I did.”", "options": ["Were", "Do", "Did", "Had"], "a": "Did", "hint": "Past question with 'have to' ('yesterday' / 'Yes, I did').", "why": "Form past questions with 'have to' using 'Did + subject + have to'.", "arWhy": "في السؤال الماضي مع have to نستخدم Did في بداية السؤال."}, {"kind": "mcq", "title": "Mock Exam · Unit 8 (5/5)", "stop": 1, "stamp": true, "q": "10. Before she broke her arm last year, Reem ___ play the piano beautifully.", "options": ["could", "must", "can", "should"], "a": "could", "hint": "Past ability ('Before she broke her arm last year').", "why": "'could' is the simple past form of 'can' for past ability.", "arWhy": "للتعبير عن القدرة في الماضي نستخدم could."}, {"kind": "mcq", "title": "Mock Exam · Unit 9 (1/5)", "stop": 2, "q": "11. If we don’t book the train tickets tonight, we ___ find any seats left.", "options": ["don't", "won't", "aren't", "didn't"], "a": "won't", "hint": "Negative First Conditional result clause.", "why": "If + Present Simple → will / won’t + infinitive (won’t find).", "arWhy": "جواب الشرط المنفي في الحالة الشرطية الأولى يتكون من won't + المصدر."}, {"kind": "mcq", "title": "Mock Exam · Unit 9 (2/5)", "stop": 2, "q": "12. I’ll send you the final slides as soon as the meeting ___.", "options": ["finishes", "finished", "is finishing", "will finish"], "a": "finishes", "hint": "Time clause after 'as soon as'.", "why": "Never use 'will' after 'as soon as'; use Present Simple (finishes).", "arWhy": "بعد as soon as نستخدم المضارع البسيط (finishes) وليس will."}, {"kind": "mcq", "title": "Mock Exam · Unit 9 (3/5)", "stop": 2, "q": "13. Don’t cross the street until the traffic lights ___ green.", "options": ["will turn", "turned", "turning", "turn"], "a": "turn", "hint": "Time clause after 'until'.", "why": "Use Present Simple ('turn') after 'until'.", "arWhy": "بعد until نستخدم المضارع البسيط (turn)."}, {"kind": "mcq", "title": "Mock Exam · Unit 9 (4/5)", "stop": 2, "q": "14. “Oh no, I forgot my wallet at home!” — “Don’t worry, I ___ lend you some money.”", "options": ["did", "'ll", "do", "'m"], "a": "'ll", "hint": "Instant offer made right now.", "why": "Use 'will ('ll)' for spontaneous offers and decisions.", "arWhy": "عرض مساعدة فوري لحظة الكلام، فنستخدم 'll (will)."}, {"kind": "mcq", "title": "Mock Exam · Unit 9 (5/5)", "stop": 2, "stamp": true, "q": "15. We ran to the platform and arrived just ___ time to catch the express train.", "options": ["in", "at", "with", "by"], "a": "in", "hint": "Phrase meaning 'early enough, before it was too late'.", "why": "'just in time' = right before the deadline/departure.", "arWhy": "التعبير الثابت بمعنى «في الوقت المناسب قبل فوات الأوان» هو just in time."}, {"kind": "mcq", "title": "Mock Exam · Unit 10 (1/5)", "stop": 3, "q": "16. The manager refused ___ the contract without reading the legal terms first.", "options": ["sign", "signed", "to sign", "signing"], "a": "to sign", "hint": "Verb pattern after 'refuse'.", "why": "'refuse' is followed by 'to + infinitive' (refused to sign).", "arWhy": "الفعل refuse يتبعه دائماً to + المصدر (to sign)."}, {"kind": "mcq", "title": "Mock Exam · Unit 10 (2/5)", "stop": 3, "q": "17. Every winter, my cousins and I go ___ in the mountains of Lebanon.", "options": ["ski", "skiing", "to ski", "skied"], "a": "skiing", "hint": "Verb pattern for sports/activities after 'go'.", "why": "Use 'go + -ing' for sports and outdoor activities (go skiing).", "arWhy": "مع الرياضات والأنشطة نستخدم قاعدة go + -ing (go skiing)."}, {"kind": "mcq", "title": "Mock Exam · Unit 10 (3/5)", "stop": 3, "q": "18. We used to visit Taif every summer, but once, in 2019, we ___ to Abha instead.", "options": ["went", "use to go", "going", "used to go"], "a": "went", "hint": "This happened only ONCE in 2019 (not a repeated habit).", "why": "Use Past Simple ('went') — never 'used to' — for a single action in the past.", "arWhy": "للأحداث التي وقعت مرة واحدة فقط في الماضي (once, in 2019) نستخدم الماضي البسيط (went) ولا نستخدم used to."}, {"kind": "mcq", "title": "Mock Exam · Unit 10 (4/5)", "stop": 3, "q": "19. My parents never let me ___ out past midnight when I was a teenager.", "options": ["stayed", "to stay", "staying", "stay"], "a": "stay", "hint": "Pattern: let + somebody + infinitive without 'to'.", "why": "'let + somebody + bare infinitive' (let me stay).", "arWhy": "الفعل let يتبعه مفعول ثم المصدر بدون to (stay)."}, {"kind": "mcq", "title": "Mock Exam · Unit 10 (5/5)", "stop": 3, "stamp": true, "q": "20. There were ___ tourists at the museum that we had to queue for an hour.", "options": ["so", "such a", "so many", "so much"], "a": "so many", "hint": "'tourists' is a plural countable noun.", "why": "Use 'so many' before plural countable nouns (so many tourists).", "arWhy": "كلمة tourists جمع معدود، فنستخدم معها so many."}, {"kind": "mcq", "title": "Mock Exam · Unit 11 (1/5)", "stop": 4, "q": "21. The first modern digital camera ___ in 1975 by Steven Sasson.", "options": ["was built", "built", "has built", "is built"], "a": "was built", "hint": "Past Simple Passive with a singular subject ('camera') and finished year (1975).", "why": "Past Simple Passive (singular): 'was built'.", "arWhy": "مبني للمجهول في الماضي البسيط (1975) مع الفاعل المفرد (camera) ← was built."}, {"kind": "mcq", "title": "Mock Exam · Unit 11 (2/5)", "stop": 4, "q": "22. Thousands of bottles of olive oil ___ exported from the Mediterranean every year.", "options": ["have", "are", "is", "was"], "a": "are", "hint": "'Thousands of bottles' is plural + 'every year' (Present Simple Passive).", "why": "Present Simple Passive (plural): 'are exported'.", "arWhy": "الفاعل جمع (Thousands of bottles) والزمن مضارع بسيط مجهول ← are."}, {"kind": "mcq", "title": "Mock Exam · Unit 11 (3/5)", "stop": 4, "q": "23. That famous novel ___ into more than thirty languages since 2010.", "options": ["translates", "was translating", "has translated", "has been translated"], "a": "has been translated", "hint": "'since 2010' + singular passive ('novel').", "why": "Present Perfect Passive (singular): 'has been translated'.", "arWhy": "وجود since 2010 مع المبني للمجهول للفاعل المفرد (novel) يتطلب has been translated."}, {"kind": "mcq", "title": "Mock Exam · Unit 11 (4/5)", "stop": 4, "q": "24. When ___ the ancient ruins of Al-Ula first photographed from the air?", "options": ["were", "are", "did", "was"], "a": "were", "hint": "'ruins' is plural + past passive question ('first photographed').", "why": "Past Simple Passive question (plural): 'When were ... photographed?'", "arWhy": "سؤال مبني للمجهول في الماضي مع الفاعل الجمع (ruins) فنستخدم were."}, {"kind": "mcq", "title": "Mock Exam · Unit 11 (5/5)", "stop": 4, "stamp": true, "q": "25. ___ the climb was exhausting, the hikers enjoyed the view from the summit.", "options": ["Because", "However", "So", "Although"], "a": "Although", "hint": "Contrast between two clauses in one sentence.", "why": "'Although' connects two contrasting clauses in a single sentence.", "arWhy": "تُستخدم Although للتناقض في بداية جملة واحدة مكونة من شطرين."}, {"kind": "mcq", "title": "Mock Exam · Vocabulary (1/5)", "stop": 5, "q": "26. After a noisy week in the city, my grandfather loves sitting in his garden for some ___ and quiet.", "options": ["safe", "peace", "fame", "salt"], "a": "peace", "hint": "Unit 7 word pair meaning 'calm and silence'.", "why": "The fixed word pair is 'peace and quiet'.", "arWhy": "الزوج اللفظي الصحيح من الوحدة السابعة هو peace and quiet (الهدوء والسكينة)."}, {"kind": "mcq", "title": "Mock Exam · Vocabulary (2/5)", "stop": 5, "q": "27. A brave ___ climbed through the thick smoke to rescue a child from the burning apartment.", "options": ["lawyer", "firefighter", "decorator", "architect"], "a": "firefighter", "hint": "Unit 8 job: who puts out fires and rescues people?", "why": "A 'firefighter' puts out fires and saves lives.", "arWhy": "رجل الإطفاء الذي يخمد الحرائق وينقذ الناس يُسمى firefighter."}, {"kind": "mcq", "title": "Mock Exam · Vocabulary (3/5)", "stop": 5, "q": "28. Several Asian countries ___ smartphones, cars, and electronics to markets all over the world.", "options": ["delay", "melt", "queue", "export"], "a": "export", "hint": "Unit 9 verb meaning 'sell and send goods to other countries'.", "why": "'export' means to send products to another country for sale.", "arWhy": "الفعل export من الوحدة التاسعة يعني «يُصدِّر» البضائع للخارج."}, {"kind": "mcq", "title": "Mock Exam · Vocabulary (4/5)", "stop": 5, "q": "29. Giant waves pushed the cargo ship dangerously close to a floating ___ in the North Atlantic.", "options": ["footpath", "handrail", "iceberg", "mess"], "a": "iceberg", "hint": "Unit 10 noun: a huge mass of ice floating in the ocean.", "why": "An 'iceberg' is a massive floating block of ice in the sea.", "arWhy": "الجبل الجليدي العائم في المحيط يُسمى iceberg."}, {"kind": "mcq", "title": "Mock Exam · Vocabulary (5/5)", "stop": 5, "stamp": true, "q": "30. Using powerful X-ray telescopes, ___ can study distant stars and galaxies in space.", "options": ["dentists", "plumbers", "astronomers", "librarians"], "a": "astronomers", "hint": "Unit 11 noun: scientists who study stars and space.", "why": "'Astronomers' are scientists who study objects in space.", "arWhy": "علماء الفلك الذين يدرسون النجوم والفضاء يُسمّون astronomers."}]}];
+const STOPS=["Unit 7", "Unit 8", "Unit 9", "Unit 10", "Unit 11", "Vocabulary"];
+const IRREGULAR_VERBS=[["be", "was / were", "been", "يكون"], ["become", "became", "become", "يصبح"], ["begin", "began", "begun", "يبدأ"], ["break", "broke", "broken", "يكسر / يتعطل"], ["bring", "brought", "brought", "يُحضر"], ["build", "built", "built", "يبني"], ["buy", "bought", "bought", "يشتري"], ["catch", "caught", "caught", "يمسك / يلحق بـ"], ["choose", "chose", "chosen", "يختار"], ["come", "came", "come", "يأتي"], ["cost", "cost", "cost", "يكلّف"], ["cut", "cut", "cut", "يقطع"], ["do", "did", "done", "يفعل"], ["draw", "drew", "drawn", "يرسم"], ["drink", "drank", "drunk", "يشرب"], ["drive", "drove", "driven", "يقود"], ["eat", "ate", "eaten", "يأكل"], ["fall", "fell", "fallen", "يسقط"], ["feel", "felt", "felt", "يشعر"], ["find", "found", "found", "يجد"], ["fly", "flew", "flown", "يطير / يسافر جواً"], ["forget", "forgot", "forgotten", "ينسى"], ["get", "got", "got", "يحصل / يصبح / يصل"], ["give", "gave", "given", "يعطي"], ["go", "went", "gone / been", "يذهب"], ["grow", "grew", "grown", "ينمو / يزرع"], ["have", "had", "had", "يملك / يتناول"], ["hear", "heard", "heard", "يسمع"], ["hold", "held", "held", "يمسك / يعقد"], ["keep", "kept", "kept", "يحفظ / يبقي"], ["know", "knew", "known", "يعرف"], ["leave", "left", "left", "يغادر / يترك"], ["lend", "lent", "lent", "يُقرض"], ["let", "let", "let", "يسمح / يدع"], ["lose", "lost", "lost", "يفقد / يخسر"], ["make", "made", "made", "يصنع / يجعل"], ["meet", "met", "met", "يقابل"], ["pay", "paid", "paid", "يدفع"], ["put", "put", "put", "يضع"], ["read", "read (/red/)", "read (/red/)", "يقرأ"], ["ride", "rode", "ridden", "يركب"], ["ring", "rang", "rung", "يرن / يتصل"], ["run", "ran", "run", "يجري / يدير"], ["say", "said", "said", "يقول"], ["see", "saw", "seen", "يرى"], ["sell", "sold", "sold", "يبيع"], ["send", "sent", "sent", "يرسل"], ["show", "showed", "shown", "يعرض / يُظهر"], ["sit", "sat", "sat", "يجلس"], ["sleep", "slept", "slept", "ينام"], ["speak", "spoke", "spoken", "يتحدث"], ["spend", "spent", "spent", "ينفق / يقضي وقتاً"], ["stand", "stood", "stood", "يقف"], ["steal", "stole", "stolen", "يسرق"], ["swim", "swam", "swum", "يسبح"], ["take", "took", "taken", "يأخذ / يستغرق"], ["teach", "taught", "taught", "يُعلّم"], ["tell", "told", "told", "يُخبر"], ["think", "thought", "thought", "يفكر / يعتقد"], ["throw", "threw", "thrown", "يرمي"], ["understand", "understood", "understood", "يفهم"], ["wake", "woke", "woken", "يستيقظ"], ["wear", "wore", "worn", "يرتدي"], ["win", "won", "won", "يفوز"], ["write", "wrote", "written", "يكتب"]];
+
+function flatten(tasks){
+  const out=[];
+  tasks.forEach(t=>{
+    if(t.items){
+      t.items.forEach((it,i)=>{
+        const c=Object.assign({},t,it);
+        delete c.items;
+        c.n=i+1;
+        c.of=t.items.length;
+        out.push(c);
+      });
+    } else out.push(t);
+  });
+  return out;
+}
+PARTS.forEach(p=>{p.flat=flatten(p.tasks)});
+function maxOf(t){return t.kind==="mcq"?1:0}
+
+function fresh(){
+  return{
+    name:"",
+    view:"home",
+    p:0,
+    t:0,
+    pts:{},
+    done:{},
+    tries:{},
+    wrong:{},
+    finished:{},
+    passageOpen:{}
+  };
+}
+let S=fresh();
+function save(){try{localStorage.setItem(UNIT.lsKey,JSON.stringify(S))}catch(e){}}
+function load(){try{const s=localStorage.getItem(UNIT.lsKey);return s?JSON.parse(s):null}catch(e){return null}}
+
+/* Reading Comfort Preferences (Theme + Font Size) */
+const FONT_SIZES=[15,17,19,21];
+let PREFS={theme:null,fsIdx:1};
+function loadPrefs(){
+  try{
+    const p=JSON.parse(localStorage.getItem(UNIT.prefsKey)||"null");
+    if(p){
+      if(p.theme==="light"||p.theme==="dark")PREFS.theme=p.theme;
+      if(typeof p.fsIdx==="number"&&p.fsIdx>=0&&p.fsIdx<FONT_SIZES.length)PREFS.fsIdx=p.fsIdx;
+    }
+  }catch(e){}
+}
+function savePrefs(){try{localStorage.setItem(UNIT.prefsKey,JSON.stringify(PREFS))}catch(e){}}
+function isDarkActive(){
+  if(PREFS.theme==="dark")return true;
+  if(PREFS.theme==="light")return false;
+  return window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;
+}
+function applyPrefs(){
+  if(PREFS.theme)document.documentElement.setAttribute("data-theme",PREFS.theme);
+  else document.documentElement.removeAttribute("data-theme");
+  document.documentElement.style.setProperty("--fs",FONT_SIZES[PREFS.fsIdx]+"px");
+  const tb=document.getElementById("themebtn");
+  if(tb)tb.textContent=isDarkActive()?"☀️":"🌙";
+  const fd=document.getElementById("fontdec"),fi=document.getElementById("fontinc");
+  if(fd)fd.disabled=PREFS.fsIdx<=0;
+  if(fi)fi.disabled=PREFS.fsIdx>=FONT_SIZES.length-1;
+}
+
+const $=s=>document.querySelector(s);
+const app=$("#app");
+function h(tag,attrs,...kids){
+  const e=document.createElement(tag);
+  if(attrs)for(const k in attrs){
+    const v=attrs[k];
+    if(v==null||v===false)continue;
+    if(k==="class")e.className=v;
+    else if(k==="html")e.innerHTML=v;
+    else if(k.startsWith("on"))e.addEventListener(k.slice(2),v);
+    else e.setAttribute(k,v===true?"":v);
+  }
+  kids.flat().forEach(c=>{
+    if(c==null||c===false)return;
+    e.appendChild(typeof c==="string"?document.createTextNode(c):c);
+  });
+  return e;
+}
+function key(p,i){return PARTS[p].id+":"+i}
+function esc(s){return String(s).replace(/[&<>]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[m]))}
+
+function partScore(pi){
+  let got=0,max=0;
+  PARTS[pi].flat.forEach((t,i)=>{
+    const m=maxOf(t);
+    if(!m)return;
+    max+=m;
+    got+=S.pts[key(pi,i)]||0;
+  });
+  return{got,max};
+}
+function partDone(pi){return PARTS[pi].flat.every((t,i)=>S.done[key(pi,i)])}
+function allPartsDone(){return PARTS.every((p,i)=>partDone(i))}
+function totals(){
+  let got=0,max=0;
+  PARTS.forEach((p,pi)=>{const s=partScore(pi);got+=s.got;max+=s.max});
+  return{got,max};
+}
+function updateBar(){
+  let n=0,d=0;
+  PARTS.forEach((p,pi)=>p.flat.forEach((t,i)=>{n++;if(S.done[key(pi,i)])d++}));
+  const pc=n?Math.round(d/n*100):0;
+  $("#progbar").style.width=pc+"%";
+  $("#pct").textContent=pc+"%";
+}
+function pct(s){return s.max?Math.round(s.got/s.max*100):0}
+function fmt(x){return (Math.round(x*2)/2).toString()}
+
+/* Collect all answered questions where pts < 1 (wrong or 2nd-try) */
+function collectMistakes(){
+  const out=[];
+  PARTS.forEach((p,pi)=>{
+    p.flat.forEach((t,ti)=>{
+      if(maxOf(t)===0)return;
+      const k=key(pi,ti);
+      if(S.done[k]&&(S.pts[k]||0)<1){
+        out.push({pi,ti,k,partTitle:p.title,task:t,origPts:S.pts[k]||0});
+      }
+    });
+  });
+  return out;
+}
+
+/* Ephemeral state for Review Mistakes session (never overwrites official scores) */
+let M={items:[],idx:0,results:{}};
+
+function startMistakesReview(){
+  const list=collectMistakes();
+  if(!list.length)return;
+  M={items:list,idx:0,results:{}};
+  go("mistakes");
+}
+
+function go(view){S.view=view;save();render();window.scrollTo(0,0)}
+function render(){
+  updateBar();
+  app.innerHTML="";
+  if(S.view==="task")renderTask();
+  else if(S.view==="partdone")renderPartDone();
+  else if(S.view==="results")renderResults();
+  else if(S.view==="mistakes")renderMistakes();
+  else if(S.view==="mistakesdone")renderMistakesDone();
+  else renderHome();
+}
+
+function anyDone(){return Object.keys(S.done).length>0}
+function firstOpen(){for(let i=0;i<PARTS.length;i++)if(!partDone(i))return i;return -1}
+
+function teacherBanner(){
+  return h("div",{class:"teacher-banner"},
+    h("div",{class:"teacher-left"},
+      h("div",{class:"teacher-logo"},h("img",{src:LOGO_DATA_URI,alt:"Professional Learning Logo"})),
+      h("div",{class:"teacher-info"},
+        h("span",{class:"teacher-tagline"},UNIT.teacherBrand),
+        h("span",{class:"teacher-name"},UNIT.teacherName),
+        h("span",{class:"teacher-sub"},"Headway Pre-Intermediate (2nd Edition) · Units 7–11")
+      )
+    ),
+    h("a",{class:"teacher-contact",href:"tel:"+UNIT.teacherPhone,"aria-label":"Call "+UNIT.teacherName+" "+UNIT.teacherPhone},
+      h("span",{html:"&#128222;"}),
+      UNIT.teacherPhone
+    )
+  );
+}
+
+function renderHome(){
+  const nameIn=h("input",{type:"text",id:"student-name",placeholder:"Your full name / اكتب اسمك الكامل",value:S.name,autocomplete:"name",oninput:e=>{S.name=e.target.value;save()}});
+  const list=h("div",{class:"parts"});
+  let lastStage="";
+  PARTS.forEach((p,pi)=>{
+    if(p.stage!==lastStage){list.appendChild(h("div",{class:"group"},p.stage));lastStage=p.stage}
+    const s=partScore(pi),dn=partDone(pi),started=p.flat.some((t,i)=>S.done[key(pi,i)]||(S.tries&&S.tries[key(pi,i)]));
+    list.appendChild(h("button",{type:"button",class:"part"+(dn?" done":""),onclick:()=>openPart(pi)},
+      h("span",{class:"num"},dn?"✓":String(pi+1)),
+      h("span",null,h("span",{class:"t"},p.title),h("br"),h("span",{class:"d"},p.desc)),
+      h("span",{class:"score"},dn?(s.max?pct(s)+"% · Review":"Review"):started?"Continue":"")
+    ));
+  });
+  const t=totals();
+  const nextIdx=firstOpen();
+  const primaryLabel=nextIdx===-1?"View Score Report":(anyDone()?"Continue":"Start");
+  const primaryAction=()=>nextIdx===-1?go("results"):openPart(nextIdx);
+  const mistakesCount=collectMistakes().length;
+
+  app.appendChild(h("div",{class:"stack"},
+    teacherBanner(),
+    h("div",{class:"stack",style:"gap:10px"},
+      h("p",{class:"eyebrow"},UNIT.eyebrow),
+      h("h1",null,UNIT.h1),
+      h("p",{class:"muted"},"Work through the 9 parts in order. Every question checks your answer straight away. On 4-option questions, if you miss the first try, you get a hint and one more chance. At the end, take a screenshot of your score screen and send it to "+UNIT.teacherName+"."),
+      h("p",{class:"ar-intro"},"تدرّب على الأقسام التسعة بالترتيب. يتم تصحيح كل سؤال فورياً؛ وفي أسئلة الاختيار من متعدد (4 اختيارات) ستحصل على تلميح ومحاولة ثانية عند الخطأ. في النهاية التقط صورة لشاشة النتيجة وأرسلها إلى مجدي السيد.")
+    ),
+    h("div",{class:"card"},
+      h("label",{for:"student-name"},h("b",null,"Your name"),h("span",{class:"muted"}," (appears on your final score report / يظهر في شهادة النتيجة)")),
+      nameIn,
+      h("div",{class:"row"},
+        h("button",{class:"btn",type:"button",onclick:primaryAction},primaryLabel),
+        h("button",{class:"btn ghost",type:"button",onclick:()=>go("results")},"Score screen"),
+        mistakesCount?h("button",{class:"btn blue",type:"button",onclick:()=>startMistakesReview()},"Review Mistakes ("+mistakesCount+")"):null
+      )
+    ),
+    list,
+    anyDone()?h("p",{class:"muted"},"Points so far: "+fmt(t.got)+" of "+t.max):null
+  ));
+}
+
+function openPart(pi){
+  S.p=pi;
+  if(partDone(pi)){go("partdone");return}
+  const f=PARTS[pi].flat;
+  let t=f.findIndex((x,i)=>!S.done[key(pi,i)]);
+  S.t=t<0?0:t;
+  go("task");
+}
+function reviewPart(pi){S.p=pi;S.t=0;go("task")}
+function resetPart(pi){
+  const f=PARTS[pi].flat;
+  f.forEach((x,i)=>{
+    const k=key(pi,i);
+    delete S.done[k];
+    delete S.pts[k];
+    if(S.tries)delete S.tries[k];
+    if(S.wrong)delete S.wrong[k];
+  });
+  delete S.finished[PARTS[pi].id];
+  S.p=pi;
+  S.t=0;
+  go("task");
+}
+
+function stampBar(){
+  const P=PARTS[S.p];
+  const got=new Set(P.flat.filter((t,i)=>t.stamp&&S.done[key(S.p,i)]).map(t=>t.stop));
+  return h("div",{class:"basket"},
+    h("span",null,h("b",null,"Stamps: "),got.size+" of "+STOPS.length),
+    h("span",{class:"stamps"},STOPS.map((s,i)=>h("span",{class:"stamp"+(got.has(i)?" on":"")},(got.has(i)?"✓ ":"")+s)))
+  );
+}
+
+/* Passage box with automatic Text-Evidence highlighting support */
+function buildPassageHTML(tableId, evidenceText){
+  const tb=TABLES[tableId];
+  if(!tb)return "";
+  let raw=tb.html;
+  if(evidenceText&&raw.includes(evidenceText)){
+    raw=raw.replace(evidenceText,"<mark class=\"ev-mark\">"+evidenceText+"</mark>");
+  }
+  return raw;
+}
+
+function passageBox(tableId, evidenceText, showHighlightNow){
+  const tb=TABLES[tableId];
+  if(!tb)return null;
+  if(!S.passageOpen)S.passageOpen={};
+  const isOpen=showHighlightNow?true:(S.passageOpen[tableId]!==false);
+  const bodyEl=h("div",{class:"passage-body",html:buildPassageHTML(tableId,showHighlightNow?evidenceText:null)});
+  const evBanner=h("div",{class:"ev-banner",hidden:!(showHighlightNow&&evidenceText)},
+    h("span",null,"💡 Text evidence highlighted below"),
+    h("span",{class:"ar"},"تم تظليل دليل الإجابة داخل القطعة")
+  );
+  const det=h("details",{class:"passage-details",open:isOpen},
+    h("summary",null,tb.title),
+    evBanner,
+    bodyEl
+  );
+  det.addEventListener("toggle",()=>{
+    if(!S.passageOpen)S.passageOpen={};
+    S.passageOpen[tableId]=det.open;
+    save();
+  });
+  det.highlightEvidence=function(ev){
+    if(!ev)return;
+    bodyEl.innerHTML=buildPassageHTML(tableId,ev);
+    evBanner.hidden=false;
+    det.open=true;
+  };
+  return det;
+}
+
+function renderTask(){
+  const P=PARTS[S.p],T=P.flat[S.t],K=key(S.p,S.t);
+  const inReview=partDone(S.p);
+  const card=h("div",{class:"card"});
+  const eyebrow=h("p",{class:"eyebrow"},"Part "+(S.p+1)+" of "+PARTS.length+" · "+P.title);
+  if(inReview)eyebrow.appendChild(h("span",{class:"rev-pill"},"Review"));
+  card.appendChild(h("div",{class:"stack",style:"gap:6px"},
+    eyebrow,
+    h("h2",null,T.title),
+    T.of?h("p",{class:"counter"},"Question "+T.n+" of "+T.of):null
+  ));
+  if(P.mission)card.appendChild(stampBar());
+  let pb=null;
+  if(T.table){
+    pb=passageBox(T.table,T.ev,Boolean(S.done[K]&&T.ev));
+    if(pb)card.appendChild(pb);
+  }
+  const fb=h("div",{class:"fb",role:"status","aria-live":"polite"});
+  const isLast=S.t===P.flat.length-1;
+  const nextLabel=isLast?(inReview?"Back to part summary":"Finish part"):"Next";
+  const next=h("button",{class:"btn",type:"button",disabled:true,onclick:()=>advance()},nextLabel);
+  const prev=S.t>0?h("button",{class:"btn ghost",type:"button",onclick:()=>{S.t--;go("task")}},"← Previous"):null;
+
+  const ctx={
+    T,K,fb,next,card,pb,
+    resolve:(pts)=>{
+      S.pts[K]=pts;
+      S.done[K]=true;
+      save();
+      next.disabled=false;
+      updateBar();
+      if(pb&&T.ev)pb.highlightEvidence(T.ev);
+      if(P.mission){
+        const b=card.querySelector(".basket");
+        if(b)b.replaceWith(stampBar());
+      }
+      try{next.focus({preventScroll:true})}catch(e){}
+    }
+  };
+  const body=(KIND[T.kind]||KIND.info)(ctx);
+  if(body)card.appendChild(body);
+  card.appendChild(fb);
+  card.appendChild(h("div",{class:"row "+(prev?"between":"end")},prev,next));
+  app.appendChild(card);
+  if(S.done[K])next.disabled=false;
+}
+
+function advance(){
+  const P=PARTS[S.p];
+  S.done[key(S.p,S.t)]=true;
+  save();
+  if(S.t<P.flat.length-1){S.t++;go("task")}
+  else{S.finished[P.id]=true;go("partdone")}
+}
+
+function gapQ(q){
+  const p=h("p",{class:"q"});
+  const parts=String(q).split("___");
+  parts.forEach((x,i)=>{
+    p.appendChild(document.createTextNode(x));
+    if(i<parts.length-1)p.appendChild(h("span",{class:"gap"},"\u00a0"));
+  });
+  return p;
+}
+function fillGaps(qEl,ans){
+  const gaps=qEl.querySelectorAll(".gap");
+  if(!gaps.length)return;
+  const bits=gaps.length>1?String(ans).split(" … "):[String(ans)];
+  gaps.forEach((g,i)=>{g.textContent=(bits[i]||bits[0]);g.classList.add("filled")});
+}
+
+function formatWhy(T){
+  let out=esc(T.why||"");
+  if(T.arWhy)out+="<span class='fb-ar'>"+esc(T.arWhy)+"</span>";
+  return out;
+}
+
+const LETTERS=["A","B","C","D"];
+const KIND={
+  info(c){c.next.disabled=false;return h("div",{class:"stack",html:c.T.html||""})},
+  mcq(c){
+    if(!S.tries)S.tries={};
+    if(!S.wrong)S.wrong={};
+    const T=c.T,qEl=gapQ(T.q);
+    const isTF=T.options.length===2;
+    const opts=h("div",{class:"opts"+(isTF?" tf":"")});
+    let tries=S.tries[c.K]||0;
+    let wrongList=Array.isArray(S.wrong[c.K])?S.wrong[c.K].slice():[];
+    let over=false;
+
+    const btns=T.options.map((o,idx)=>h("button",{class:"opt",type:"button","data-val":o,onclick:e=>pick(o,e.currentTarget)},
+      !isTF?h("span",{class:"opt-ltr"},LETTERS[idx]||String(idx+1)):null,
+      h("span",{class:"opt-txt"},o)
+    ));
+    btns.forEach(b=>opts.appendChild(b));
+
+    function finish(pts,ok){
+      over=true;
+      btns.forEach(b=>b.disabled=true);
+      fillGaps(qEl,T.a);
+      c.fb.className="fb "+(ok?"ok":"bad");
+      const lead=ok?(pts===1?"<b>Correct!</b> ":"<b>Correct on the second try!</b> "):"<b>The answer is: "+esc(T.a)+"</b> · ";
+      c.fb.innerHTML=lead+formatWhy(T);
+      c.resolve(pts);
+    }
+
+    function pick(o,b){
+      if(over)return;
+      if(o===T.a){b.classList.add("ok");finish(tries===0?1:0.5,true);return}
+      b.classList.add("bad");
+      b.disabled=true;
+      tries++;
+      if(!wrongList.includes(o))wrongList.push(o);
+      S.tries[c.K]=tries;
+      S.wrong[c.K]=wrongList;
+      save();
+      if(tries===1&&T.options.length>2){
+        c.fb.className="fb hint";
+        c.fb.innerHTML="<b>Not quite.</b> "+esc(T.hint||"Read the sentence carefully and try once more.");
+      } else {
+        btns.forEach(x=>{if(x.dataset.val===T.a)x.classList.add("show")});
+        finish(0,false);
+      }
+    }
+
+    if(S.done[c.K]){
+      over=true;
+      const savedPts=S.pts[c.K]||0;
+      const ok=savedPts>0;
+      btns.forEach(b=>{
+        b.disabled=true;
+        const val=b.dataset.val;
+        if(wrongList.includes(val))b.classList.add("bad");
+        if(val===T.a)b.classList.add(ok?"ok":"show");
+      });
+      fillGaps(qEl,T.a);
+      c.fb.className="fb "+(ok?"ok":"bad");
+      const lead=ok?(savedPts===1?"<b>Correct!</b> ":"<b>Correct on the second try!</b> "):"<b>The answer is: "+esc(T.a)+"</b> · ";
+      c.fb.innerHTML=lead+formatWhy(T);
+    } else if(tries>0){
+      btns.forEach(b=>{
+        if(wrongList.includes(b.dataset.val)){
+          b.classList.add("bad");
+          b.disabled=true;
+        }
+      });
+      c.fb.className="fb hint";
+      c.fb.innerHTML="<b>Not quite.</b> "+esc(T.hint||"Read the sentence carefully and try once more.");
+    }
+    return h("div",{class:"stack"},qEl,opts);
+  }
+};
+
+/* ==================== REVIEW MISTAKES MODE ==================== */
+function renderMistakes(){
+  if(!M.items.length){go("results");return}
+  const item=M.items[M.idx];
+  const T=item.task;
+  const savedRes=M.results[item.k];
+  const card=h("div",{class:"card"});
+
+  const statusTag=item.origPts===0
+    ?h("span",{class:"rev-pill warn"},"Previously missed")
+    :h("span",{class:"rev-pill amber"},"2nd-try question");
+  const eyebrow=h("p",{class:"eyebrow"},"Review Mistakes · "+item.partTitle);
+  eyebrow.appendChild(statusTag);
+
+  card.appendChild(h("div",{class:"stack",style:"gap:6px"},
+    eyebrow,
+    h("h2",null,T.title),
+    h("p",{class:"counter"},"Mistake "+(M.idx+1)+" of "+M.items.length+" · Practice round (does not change official score)")
+  ));
+
+  let pb=null;
+  if(T.table){
+    pb=passageBox(T.table,T.ev,Boolean(savedRes&&T.ev));
+    if(pb)card.appendChild(pb);
+  }
+
+  const qEl=gapQ(T.q);
+  const isTF=T.options.length===2;
+  const opts=h("div",{class:"opts"+(isTF?" tf":"")});
+  const fb=h("div",{class:"fb",role:"status","aria-live":"polite"});
+  const isLast=M.idx===M.items.length-1;
+  const next=h("button",{class:"btn",type:"button",disabled:!savedRes,onclick:()=>{
+    if(!isLast){M.idx++;render();window.scrollTo(0,0)}
+    else go("mistakesdone");
+  }},isLast?"Finish review":"Next mistake");
+  const prev=M.idx>0?h("button",{class:"btn ghost",type:"button",onclick:()=>{M.idx--;render();window.scrollTo(0,0)}},"← Previous"):h("button",{class:"btn ghost",type:"button",onclick:()=>go("results")},"← Back to score");
+
+  let tries=0,over=false,wrongLocal=[];
+  const btns=T.options.map((o,idx)=>h("button",{class:"opt",type:"button","data-val":o,onclick:e=>pickM(o,e.currentTarget)},
+    !isTF?h("span",{class:"opt-ltr"},LETTERS[idx]||String(idx+1)):null,
+    h("span",{class:"opt-txt"},o)
+  ));
+  btns.forEach(b=>opts.appendChild(b));
+
+  function finishM(pts,ok){
+    over=true;
+    M.results[item.k]={pts,ok,wrong:wrongLocal.slice()};
+    btns.forEach(b=>b.disabled=true);
+    fillGaps(qEl,T.a);
+    fb.className="fb "+(ok?"ok":"bad");
+    const lead=ok?(pts===1?"<b>Mastered on the first try!</b> ":"<b>Correct on the second try!</b> "):"<b>The answer is: "+esc(T.a)+"</b> · ";
+    fb.innerHTML=lead+formatWhy(T);
+    if(pb&&T.ev)pb.highlightEvidence(T.ev);
+    next.disabled=false;
+    try{next.focus({preventScroll:true})}catch(e){}
+  }
+
+  function pickM(o,b){
+    if(over)return;
+    if(o===T.a){b.classList.add("ok");finishM(tries===0?1:0.5,true);return}
+    b.classList.add("bad");
+    b.disabled=true;
+    tries++;
+    wrongLocal.push(o);
+    if(tries===1&&T.options.length>2){
+      fb.className="fb hint";
+      fb.innerHTML="<b>Not quite.</b> "+esc(T.hint||"Read the sentence carefully and try once more.");
+    } else {
+      btns.forEach(x=>{if(x.dataset.val===T.a)x.classList.add("show")});
+      finishM(0,false);
+    }
+  }
+
+  if(savedRes){
+    over=true;
+    btns.forEach(b=>{
+      b.disabled=true;
+      const val=b.dataset.val;
+      if(savedRes.wrong.includes(val))b.classList.add("bad");
+      if(val===T.a)b.classList.add(savedRes.ok?"ok":"show");
+    });
+    fillGaps(qEl,T.a);
+    fb.className="fb "+(savedRes.ok?"ok":"bad");
+    const lead=savedRes.ok?(savedRes.pts===1?"<b>Mastered on the first try!</b> ":"<b>Correct on the second try!</b> "):"<b>The answer is: "+esc(T.a)+"</b> · ";
+    fb.innerHTML=lead+formatWhy(T);
+  }
+
+  card.appendChild(h("div",{class:"stack"},qEl,opts));
+  card.appendChild(fb);
+  card.appendChild(h("div",{class:"row between"},prev,next));
+  app.appendChild(card);
+}
+
+function renderMistakesDone(){
+  const total=M.items.length;
+  const firstTry=M.items.filter(x=>M.results[x.k]&&M.results[x.k].pts===1).length;
+  const anyRight=M.items.filter(x=>M.results[x.k]&&M.results[x.k].pts>0).length;
+  const rate=total?Math.round(anyRight/total*100):100;
+  app.appendChild(h("div",{class:"card"},
+    h("p",{class:"eyebrow"},"Review Mistakes · Finished"),
+    h("h2",null,"Mistake Review Summary"),
+    h("p",{class:"big"},rate+"%"),
+    h("p",{class:"muted"},"You answered "+anyRight+" of "+total+" reviewed questions correctly ("+firstTry+" on the first try). Your official score report remains unchanged."),
+    h("p",{class:"ar-note"},"أجبتَ بشكل صحيح عن ",h("b",null,anyRight+" من أصل "+total)," أسئلة في جولة مراجعة الأخطاء (منها ",h("b",null,String(firstTry))," من المحاولة الأولى). درجتك الرسمية في الشهادة محفوظة كما هي."),
+    h("div",{class:"row"},
+      h("button",{class:"btn",type:"button",onclick:()=>startMistakesReview()},"Practice mistakes again"),
+      h("button",{class:"btn ghost",type:"button",onclick:()=>go("results")},"Back to score screen"),
+      h("button",{class:"btn ghost",type:"button",onclick:()=>go("home")},"Back to the map")
+    )
+  ));
+}
+
+let retakeArm=false;
+function renderPartDone(){
+  retakeArm=false;
+  const P=PARTS[S.p],s=partScore(S.p),nextP=S.p+1<PARTS.length?S.p+1:null;
+  const pVal=pct(s);
+  const msg=pVal>=80?"Excellent work!":pVal>=60?"Good effort. Review the questions you missed.":"Practise this section again — you’ll improve quickly.";
+  const retakeBtn=h("button",{class:"btn danger",type:"button",onclick:()=>{
+    if(!retakeArm){retakeArm=true;retakeBtn.textContent="Tap again to reset this part";return}
+    retakeArm=false;
+    resetPart(S.p);
+  }},"Retake this part");
+
+  app.appendChild(h("div",{class:"card"},
+    h("p",{class:"eyebrow"},"Part "+(S.p+1)+" of "+PARTS.length+" · Finished"),
+    h("h2",null,P.title),
+    s.max?h("p",{class:"big"},pVal+"%"):null,
+    s.max?h("p",{class:"muted"},fmt(s.got)+" of "+s.max+" points. "+msg):h("p",null,"Done."),
+    h("div",{class:"row"},
+      nextP!==null
+        ?h("button",{class:"btn",type:"button",onclick:()=>openPart(nextP)},(partDone(nextP)?"Next: ":"Continue to: ")+PARTS[nextP].title)
+        :h("button",{class:"btn",type:"button",onclick:()=>go("results")},"See my score screen"),
+      h("button",{class:"btn ghost",type:"button",onclick:()=>reviewPart(S.p)},"Review answers"),
+      h("button",{class:"btn ghost",type:"button",onclick:()=>go("home")},"Back to the map")
+    ),
+    h("div",{class:"row"},retakeBtn)
+  ));
+}
+
+let resetArm=false;
+function renderResults(){
+  resetArm=false;
+  const t=totals(),all=allPartsDone();
+  const mistakes=collectMistakes();
+  const rows=PARTS.map((p,pi)=>{
+    const s=partScore(pi),v=pct(s),dn=partDone(pi);
+    return h("div",{class:"barrow"},
+      h("span",null,(pi+1)+". "+p.title),
+      h("span",{class:"minibar"},h("i",{class:v<70?"low":"",style:"width:"+(dn?v:0)+"%"})),
+      h("span",{class:"score"},dn?v+"%":"–")
+    );
+  });
+  const weak=PARTS.filter((p,pi)=>partDone(pi)&&partScore(pi).max&&pct(partScore(pi))<70).map(p=>p.title);
+  const notDone=PARTS.filter((p,pi)=>!partDone(pi)).map(p=>p.title);
+  const reset=h("button",{class:"btn danger",type:"button",onclick:()=>{
+    if(!resetArm){resetArm=true;reset.textContent="Tap again to delete all answers";return}
+    resetArm=false;
+    const nm=S.name;
+    S=fresh();
+    S.name=nm;
+    go("home");
+  }},"Start again");
+
+  const mistakePanel=mistakes.length
+    ?h("div",{class:"mistake-box"},
+        h("div",{class:"stack",style:"gap:4px;flex:1 1 260px"},
+          h("b",null,"Focused Study · مراجعة أخطائي فقط"),
+          h("p",{class:"muted",style:"font-size:14.5px"},"Review only the "+mistakes.length+" question"+(mistakes.length===1?"":"s")+" you missed or needed a second try on."),
+          h("p",{class:"ar muted",style:"font-size:14px"},"راجع فقط الـ "+mistakes.length+" أسئلة التي أخطأت فيها أو احتجت لمحاولة ثانية.")
+        ),
+        h("button",{class:"btn blue",type:"button",onclick:()=>startMistakesReview()},"Review Mistakes ("+mistakes.length+")")
+      )
+    :(anyDone()?h("p",{class:"fb ok"},h("b",null,"Zero mistakes so far!")," Every answered question was correct on the first try.",h("span",{class:"fb-ar"},"أحسنت! لا توجد أخطاء لمراجعتها حتى الآن.")):null);
+
+  app.appendChild(h("div",{class:"stack"},
+    h("div",{class:"cert"},
+      h("div",{class:"cert-brand"},
+        h("div",{class:"cert-brand-left"},
+          h("img",{class:"cert-logo",src:LOGO_DATA_URI,alt:"Professional Learning Logo"}),
+          h("div",null,
+            h("div",{class:"eyebrow",style:"letter-spacing:1.4px"},UNIT.teacherBrand),
+            h("div",{style:"font-weight:700;font-size:16px"},UNIT.teacherName+" · "+UNIT.teacherPhone)
+          )
+        ),
+        h("p",{class:"muted"},new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}))
+      ),
+      h("p",{class:"eyebrow"},UNIT.scoreTitle),
+      h("h2",null,S.name.trim()||"(type your name on the map screen)"),
+      h("div",{class:"row",style:"gap:20px;align-items:flex-end"},
+        h("p",{class:"big"},pct(t)+"%"),
+        h("p",{class:"muted"},fmt(t.got)+" of "+t.max+" points"+(all?"":" · not finished"))
+      ),
+      h("div",{class:"stack",style:"gap:8px"},rows),
+      weak.length?h("p",null,h("b",null,"Practise again: "),weak.join(", ")):null,
+      notDone.length?h("p",{class:"muted"},"Not finished yet: "+notDone.join(", ")):h("p",{class:"muted"},"All parts finished.")
+    ),
+    mistakePanel,
+    h("p",{class:"fb hint"},"Take a screenshot of this box and send it to "+UNIT.teacherName+" ("+UNIT.teacherPhone+").",h("span",{class:"fb-ar"},"التقط لقطة شاشة (Screenshot) لهذا المربع وأرسلها إلى مجدي السيد.")),
+    h("div",{class:"row"},
+      h("button",{class:"btn",type:"button",onclick:()=>go("home")},"Back to the map"),
+      reset
+    )
+  ));
+}
+
+/* ==================== IRREGULAR VERBS MODAL ==================== */
+const verbsModal=$("#verbs-modal");
+const verbsTbody=$("#verbs-tbody");
+const verbsFilter=$("#verbs-filter");
+
+function renderVerbs(query){
+  const q=(query||"").trim().toLowerCase();
+  verbsTbody.innerHTML="";
+  const filtered=IRREGULAR_VERBS.filter(v=>!q||v.some(col=>col.toLowerCase().includes(q)));
+  if(!filtered.length){
+    verbsTbody.appendChild(h("tr",null,h("td",{colspan:"4",class:"muted",style:"text-align:center;padding:18px"},"No matching verbs found.")));
+    return;
+  }
+  filtered.forEach(v=>{
+    verbsTbody.appendChild(h("tr",null,
+      h("td",null,h("b",null,v[0])),
+      h("td",null,v[1]),
+      h("td",{class:"v3"},v[2]),
+      h("td",{class:"ar-col"},v[3])
+    ));
+  });
+}
+function openVerbs(){
+  verbsFilter.value="";
+  renderVerbs("");
+  verbsModal.hidden=false;
+  verbsFilter.focus();
+}
+function closeVerbs(){verbsModal.hidden=true}
+
+$("#verbsbtn").addEventListener("click",openVerbs);
+$("#verbs-close").addEventListener("click",closeVerbs);
+verbsModal.addEventListener("click",e=>{if(e.target===verbsModal)closeVerbs()});
+verbsFilter.addEventListener("input",e=>renderVerbs(e.target.value));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!verbsModal.hidden)closeVerbs()});
+
+/* ==================== TOP BAR CONTROLS ==================== */
+$("#homebtn").addEventListener("click",()=>go("home"));
+$("#themebtn").addEventListener("click",()=>{
+  PREFS.theme=isDarkActive()?"light":"dark";
+  savePrefs();
+  applyPrefs();
+});
+$("#fontdec").addEventListener("click",()=>{
+  if(PREFS.fsIdx>0){PREFS.fsIdx--;savePrefs();applyPrefs()}
+});
+$("#fontinc").addEventListener("click",()=>{
+  if(PREFS.fsIdx<FONT_SIZES.length-1){PREFS.fsIdx++;savePrefs();applyPrefs()}
+});
+
+function boot(){
+  $("#nav-logo").src=LOGO_DATA_URI;
+  loadPrefs();
+  applyPrefs();
+  const saved=load();
+  if(saved)S=Object.assign(fresh(),saved);
+  if(S.view==="mistakes"||S.view==="mistakesdone")S.view="results";
+  if(S.view==="task"&&(!PARTS[S.p]||!PARTS[S.p].flat[S.t]))S.view="home";
+  render();
+}
+boot();
+</script>
+</body>
+</html>
